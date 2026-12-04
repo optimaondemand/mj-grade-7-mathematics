@@ -4,70 +4,80 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lesson 8.03a Independent Practice</title>
-<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
-<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
-<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>:root{--paper:#F7F9F5;--card:#FFFFFF;--ink:#0E1C42;--ink2:#38434F;--muted:#65707C;--line:#DCE3EA;--line2:#C3CED9;--grid:#E2EAF3;--grid2:#C9D8E8;
+--blue:#1E5AA0;--blue-t:#E8F0FA;--red:#C43D27;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--ui:Inter,"Segoe UI",system-ui,sans-serif;--r:10px;--wrap:1000px}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{color:var(--ink);font:17px/1.65 var(--serif);-webkit-font-smoothing:antialiased;background-color:var(--paper);
+background-image:linear-gradient(var(--grid2) 1px,transparent 1px),linear-gradient(90deg,var(--grid2) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+background-size:100px 100px,100px 100px,20px 20px,20px 20px}
+img,video{max-width:100%;height:auto}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+@media (max-width:600px){.wrap{padding:0 16px}}
+.hero{padding:22px 0 6px}
+.brand{display:flex;align-items:center;gap:10px;font:600 12px/1.2 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);padding-bottom:16px;border-bottom:1.5px solid var(--ink)}
+.brand img{width:28px;height:28px;object-fit:contain}
+.kicker{font:600 12px/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-top:26px}
+h1{font:700 clamp(30px,4.8vw,44px)/1.08 var(--ui);letter-spacing:-.02em;margin:10px 0 10px;max-width:22ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;font:600 12px/1 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.meta span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 11px}
+.meta .pts{color:var(--blue);border-color:#C9D9EE;background:var(--blue-t)}
+main{padding:18px 0 34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 24px;margin:0 0 18px;box-shadow:0 1px 2px rgba(14,28,66,.04)}
+.ck{font:600 12px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:0 0 12px}
+.card p{margin:0 0 12px}
+.card p:last-child{margin-bottom:0}
+.card ul,.card ol{margin:0 0 14px;padding-left:1.4em}
+.card li{margin:0 0 6px}
+.card li>ul,.card li>ol{margin:6px 0 4px}
+.card h2,.card h3,.card h4{font:700 18px/1.3 var(--ui);color:var(--ink);margin:20px 0 8px}
+.card h4:first-child,.card h3:first-child,.card h2:first-child{margin-top:0}
+.card strong{font-weight:600}
+.card a{color:var(--blue)}
+.card hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.card table{border-collapse:collapse;width:100%;margin:6px 0 14px;font:15px/1.45 var(--ui)}
+.card th,.card td{border:1px solid var(--line2);padding:8px 10px;text-align:left;vertical-align:top}
+.card th{background:var(--blue-t);font-weight:600}
+.tblw{overflow-x:auto}
+.foot{border-top:1px solid var(--line2);padding:22px 0 40px;font:12.5px/1.5 var(--ui);color:var(--muted);background:rgba(247,249,245,.9)}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#optima-read-aloud{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0 4px;font:600 13px/1 var(--ui)}
+#optima-read-aloud .ora-kicker{font:600 11px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+#optima-read-aloud .ora-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#optima-read-aloud button{font:600 14px/1 var(--ui);border-radius:999px;padding:10px 18px;cursor:pointer}
+#ora-play{background:var(--blue);color:#fff;border:1.5px solid var(--blue)}
+#ora-play:disabled{background:var(--line);border-color:var(--line);color:var(--muted);cursor:default}
+#ora-stop{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+#ora-stop:disabled{color:#9aa3ad;cursor:default}
+#optima-read-aloud .ora-speed{font:600 12px/1 var(--ui);color:var(--muted);display:flex;align-items:center;gap:6px}
+#ora-rate{font:14px var(--ui);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--card)}
+#ora-status{font:12px var(--ui);color:var(--muted)}
+.ora-highlight{background:#FFF6DD!important;box-shadow:inset 3px 0 0 #E0A526;border-radius:4px;transition:background .2s}</style>
 </head>
 <body>
-<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
-    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
-        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
-        <div>
-            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
-            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
-        </div>
-    </div>
-    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
-</div>
-
-<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
-    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
-        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
-        <div style="font-size: 18px; color: #0e1c42;">Q4 &middot; Module 8</div>
-        <div style="font-size: 13px; color: #666;">Two-Dimensional Figures & Scaling</div>
-    </div>
-    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
-        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
-        <div style="font-size: 18px; color: #0e1c42;">8.03a</div>
-    </div>
-    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
-        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Points</div>
-        <div style="font-size: 16px; color: #0e1c42;">Assignment</div>
-        <div style="display: inline-block; background: #C7922C; color: #ffffff; font-size: 14px; padding: 3px 12px; border-radius: 10px; margin-top: 6px;">10 pts</div>
-    </div>
-</div>
-
-<div style="padding: 24px 34px;">
+<header class="hero"><div class="wrap">
+  <div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="">Optima Academy Online</div>
+  <div class="kicker">Grade 7 Math &middot; Two-Dimensional Figures &amp; Scaling</div>
+  <h1>Independent Practice</h1>
+  <div class="meta"><span>Lesson 8.03a</span><span>Assignment</span><span class="pts">10 pts</span></div>
 <div id="optima-read-aloud">
-<style>
-    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
-    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
-    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
-    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
-    #ora-play:hover:enabled { background: #1B2D5E; }
-    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
-    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
-    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
-    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
-    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
-    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
-    #ora-status { font-size: 12px; color: #666; }
-    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
-</style>
-    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
-    <div class="ora-controls">
-        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
-        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
-        <label class="ora-speed">Speed
-            <select id="ora-rate" aria-label="Reading speed">
-                <option value="0.8">Slower</option>
-                <option value="1" selected>Normal</option>
-                <option value="1.25">Faster</option>
-            </select>
-        </label>
-        <span id="ora-status" role="status" aria-live="polite"></span>
-    </div>
+
+<div class="ora-kicker">Read aloud</div>
+<div class="ora-controls">
+<button aria-label="Listen to this page" id="ora-play" type="button">▶︎ Listen</button>
+<button aria-label="Stop reading" disabled="" id="ora-stop" type="button">■ Stop</button>
+<label class="ora-speed">Speed
+            <select aria-label="Reading speed" id="ora-rate">
+<option value="0.8">Slower</option>
+<option selected="" value="1">Normal</option>
+<option value="1.25">Faster</option>
+</select>
+</label>
+<span aria-live="polite" id="ora-status" role="status"></span>
+</div>
 <script>
 (function () {
     "use strict";
@@ -83,9 +93,9 @@
         return;
     }
 
-    var LABEL_PLAY   = "▶️ Listen";
-    var LABEL_PAUSE  = "⏸️ Pause";
-    var LABEL_RESUME = "▶️ Resume";
+    var LABEL_PLAY   = "▶︎ Listen";
+    var LABEL_PAUSE  = "⏸︎ Pause";
+    var LABEL_RESUME = "▶︎ Resume";
     var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
     var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
 
@@ -237,24 +247,12 @@
 })();
 </script>
 </div>
-
-<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
-    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">8.03a</div>
-    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Independent Practice</div>
-    <div style="font-size: 15px; color: #666;">Assignment &middot; 10 pts</div>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
-    <p>Be sure to answer EVERY question and SUBMIT your assignment at the end.The assignment must be submitted for it to be graded and recorded in the Canvas gradebook.</p>
-</div>
-
-</div>
-
-<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
-    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 4 &middot; Two-Dimensional Figures & Scaling</div>
-    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">8.03a &middot; Independent Practice</div>
-    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
+</div></header>
+<main data-readaloud-root><div class="wrap">
+<section class="card">
+<p>Be sure to answer EVERY question and SUBMIT your assignment at the end. The assignment must be submitted for it to be graded and recorded in the Canvas gradebook.</p>
+</section>
+</div></main>
+<footer class="foot"><div class="wrap"><span>Optima Academy Online &middot; M/J Grade 7 Mathematics</span><span>Academic Design and Curriculum (AcDC) &middot; &copy; Optima Academy Online</span></div></footer>
 </body>
 </html>
