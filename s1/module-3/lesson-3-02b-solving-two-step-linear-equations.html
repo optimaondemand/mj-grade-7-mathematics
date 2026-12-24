@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.02b Solving Two-Step Linear Equations</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Algebraic Linear Expressions, Equations, & Inequalities</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.02b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Algebraic Linear Expressions, Equations, & Inequalities</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.02b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Two-Step Linear Equations</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Addition Property of Equality</strong>: If you add the same number to both sides of an equation, the two sides remain equal. For example, if a<span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mrel">=</span></span><span class="base"><span class="mord mathnormal">b</span></span></span></span></span>, then <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">a</span><span class="mbin">+</span></span><span class="base"><span class="mord mathnormal">c</span><span class="mrel">=</span></span><span class="base"><span class="mord mathnormal">b</span><span class="mbin">+</span></span><span class="base"><span class="mord mathnormal">c</span></span></span></span></span>.</p>
+<p><strong>Additive Inverse</strong>: The number that, when added to a given number, results in a sum of zero. For the number <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy">, its additive inverse is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY30y4RyMq0AxJAWTsAsOclC0wAAAA%3D" alt="negative a" loading="lazy">.</p>
+<p><strong>Associative Property</strong>: A property that states that the grouping of numbers does not affect their sum or product. For example, in addition, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLRLtNEHkja5%2BXbaQFY%2BWCwJIqYPUaSP0ISsKBmu0RYuhmkYhn1JWOxLxmGfPsh%2FdgDsAyGD5gAAAA%3D%3D" alt="open parentheses a plus b close parentheses plus c equals a plus open parentheses b plus c close parentheses" loading="lazy"> and in multiplication, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLJ3BrIzQdy01LzklNTgIyi%2FHKwuiTs6jLtkiES%2BhCV%2Bgid%2BXa2uAzDYSncFmyG4bIW6Bc7ACBr8TT6AAAA" alt="a times open parentheses b times c close parentheses equals open parentheses a times b close parentheses times c" loading="lazy"></p>
+<p><strong>Coefficient</strong>: The number in front of a variable in an algebraic term. For example, in the term <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord">5</span><span class="mord mathnormal">x</span></span></span></span></span>, the coefficient is 5.</p>
+<p><strong>Commutative Property</strong>: A property that states that the order in which numbers are added or multiplied does not affect their sum or product. For example, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3304byMoHiyXBxWyxiCHUQfXqg%2By1AwBo%2BqdRfgAAAA%3D%3D" alt="a plus b equals b plus a" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLJ3BrIzQdLJMElbLGIoSmGmqIPcoEdAN1DMWWIAAAA" alt="a times b equals b times a" loading="lazy">.</p>
+<p><strong>Constant</strong>: A number that does not change its value. In algebra, it's a term without a variable. For example, in the expression <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord">3</span><span class="mord mathnormal">x</span><span class="mbin">+</span></span><span class="base"><span class="mord">7</span></span></span></span></span>, <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord">7</span></span></span></span></span> is the constant.</p>
+<p><strong>Division Property of Equality</strong>: If you divide both sides of an equation by the same nonzero number, the two sides remain equal. For example, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHiyVBxPRB5tkBACUTT19WAAAA" alt="a equals b" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJNvpA0iY3305NucLIyMzAGiiQDxTIszMAsvLsgARQuR0ADHmlH10AAAA%3D" alt="c not equal to 0" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLN3BrIzQdLJMMlbOFiSQQU64NcYAcAE1T%2BCogAAAA%3D" alt="a divided by c equals b divided by c" loading="lazy">.</p>
+<p><strong>Equation</strong>: A mathematical statement that two expressions are equal, meaning they have the same value. It contains an equals sign (=). For example, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3064CyMoEsvLtdIGsfLCsOVQ2384WLmYJEdMH2WYHAP2XvB90AAAA" alt="2 x minus 7 equals 9" loading="lazy">.</p>
+<p><strong>Inverse Operations</strong>: Operations that undo each other. For example, addition and subtraction are inverse operations, as are multiplication and division.</p>
+<p><strong>Multiplication Property of Equality</strong>: If you multiply both sides of an equation by the same number, the two sides remain equal. For example, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHiyVBxPRB5tkBACUTT19WAAAA" alt="a equals b" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLJ3BrIzQdLJMMlbOFiSQQU64NcYAcABfmqT4gAAAA%3D" alt="a times c equals b times c" loading="lazy">.</p>
+<p><strong>Multiplicative Inverse</strong>: The number that, when multiplied by a given number, results in a product of one. For a number <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy">, its multiplicative inverse is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87QRh9I2uRm2iUCWZl2QAIipw8y1A4AVsIpt1sAAAA%3D" alt="1 over a" loading="lazy"> (as long as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLIyMzAGiiQDxTIszMAsvLsgARQuR0Aw1tdml0AAAA%3D" alt="a not equal to 0" loading="lazy">).</p>
+<p><strong>Number Line</strong>: A straight line on which every point represents a real number and every real number has a unique point associated with it.</p>
+<p><strong>One-Step Equation</strong>: An equation that requires only one operation (like addition, subtraction, multiplication, or division) to solve.</p>
+<p><strong>Solution</strong>: The value of the variable that makes an equation true.</p>
+<p><strong>Substitution Property</strong>: If two quantities are equal, then one can be replaced by the other in any expression. For example, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHiyVBxPRB5tkBACUTT19WAAAA" alt="a equals b" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> can be replaced by <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpAEkgAxewAyB3Ai0IAAAA%3D" alt="b" loading="lazy">&nbsp;in any equation or expression.</p>
+<p><strong>Rational Number</strong>: A number that can be written as a fraction, where the numerator and denominator are integers, and the denominator is not zero. This includes whole numbers, fractions, and decimals that terminate or repeat.</p>
+<p><strong>Two-Step Equation</strong>: An equation that requires two operations to solve.</p>
+<p><strong>Variable</strong>: A symbol, usually a letter, that represents one or more numbers. For example, in the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3064CyMoEsvLtdIGsfLCsOVQ2384WLmYJEdMH2WYHAP2XvB90AAAA" alt="2 x minus 7 equals 9" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy">&nbsp;is the variable.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be exploring solving one-variable linear equations that require two steps to solve. We will use our knowledge from the prior lesson and expand our understanding of linear equations from one-step to two-step. Remember that when solving an equation, we use opposite operations. Whatever we do to one side, we do to the other side in order to keep the equation balanced.</p>
+<p>&nbsp;</p>
+<p><strong>What is a Two-Step Linear Equation?</strong></p>
+<p>A two-step linear equation is a mathematical statement that requires two operations (like addition and multiplication, or subtraction and division) to solve for the unknown variable. An example of a two-step equation is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3064CyMoEsvLttIGsfLCsMVQ2384WLmZoCBHUB1lnBwC4zlKrdQAAAA%3D%3D" alt="2 x plus 3 equals 11" loading="lazy">.</p>
+<p><br><span>When solving equations, we often work the order of operations in reverse. When solving two-step equations, we start with addition or subtraction and then move to multiplication or division. Let's watch this video on how to solve a two-step linear equation.</span></p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M3 L2b.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M3 L2b.mp4" data-media-id="m-CjSymgkgGWkynocWQfwqiSscfmAeqad" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M3-L2b.mp4" data-media-id="m-CjSymgkgGWkynocWQfwqiSscfmAeqad" data-media-type="video"></video></p>
+<p><span>In the video, one of the things we learned is that we need to make sure to keep the equation balanced. To solve for the variable, we want to isolate it on one side of the equation. We do this by using opposite operations. If something is added to the variable, we subtract,&nbsp; it and vice versa. If something is multiplied by the variable, we divide, and vice versa. The key is to perform the same operation on both sides to keep the equation balanced.</span></p>
+<p><span>Here are a few basic steps we can follow to help us solve a two-step linear equation:</span></p>
+<p><strong>Undo Addition or Subtraction</strong>: Start by adding or subtracting to get rid of any constant term on the same side as the variable.</p>
+<ul>
+<li>Example: For <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3064CyMoEsvLttIGsfLCsMVQ2384WLmZoCBHUB1lnBwC4zlKrdQAAAA%3D%3D" alt="2 x plus 3 equals 11" loading="lazy">, subtract 3 from both sides to get <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3064CyMoEsvLttIGsfLCsMVQ2384WLmZoCBdUU65wNLCGyoC5RoaWRigCCHni7dIl1n5sCklzkwIozMoSizIT80pslZLyc1KUEM7ElNTNLEnMyUxWQngAmwG2%2BEy3gJiuD5KyAwB55J%2F7swEAAA%3D%3D" alt="2 x plus 3 equals 11 space rightwards arrow space 2 x plus 3 minus 3 equals 11 minus 3 space rightwards arrow space bold 2 bold italic x bold equals bold 8" loading="lazy">.</li>
+</ul>
+<p><strong>Undo Multiplication or Division</strong>: Next, divide or multiply to solve for the variable.</p>
+<ul>
+<li>Continuing the example: Divide both sides by 2 to get <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAKVRTQ%2BCMAz9K2Qm3mSCHkBhiXf5ERMQGsdKxnT8fCfhM5J48PLW9r02r11UcV06bSVkE5NS6%2FpEqTHGNQcXVUG9MAxoYiUdJFfCokoyP6IWowpYayOwEbLYRtixQc8i227ay%2F7cE13qe6G%2FKEz8XfHUPgqNxVymApvckai5BpQxedYZ8AIlF41W8MgXTujQMDdF%2F55FB1PTen1h2nLWN4p%2F7O18bv7iCrjUMbmhyMiyBb4VO9BcQEqmi69NGT9hjTwOPi3F3mmCLlr4AQAA" alt="2 x equals 8 space rightwards arrow space fraction numerator up diagonal strike 2 x over denominator up diagonal strike 2 end fraction equals 8 over 2 space rightwards arrow bold space bold italic x bold equals bold 4" loading="lazy"></li>
+</ul>
+<p>If an equation has a parenthesis with a number outside, you can either divide both sides by the number or distribute the number to the terms inside the parenthesis which we learned in an earlier lesson.</p>
+<p>If there is a fraction with an expression in the numerator and a number in the denominator, you can think of the numerator as being in parenthesis and you work with it last.</p>
+<p><br>Now let's review some examples.</p>
+<h4>Example 1:</h4>
+<p>Solve the equation. Be sure to check your answer!</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QEMjMAwvaQgWRpS2gspl2FUBWJrpmY4i0PsgNdgDZLhsYigAAAA%3D%3D" alt="negative 11 equals negative 8 x minus 13" loading="lazy"></p>
+<p><img id="224919" style="float: left;" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L02bIMGEquation1.jpg" alt="MAT07M03L02bIMGEquation1.jpg" width="207" height="251" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/224919" data-api-returntype="File" loading="lazy">To solve this equation we need to begin by moving the number that is being added or subtracted to the term with the variable. We should first notice that the variable term is on the right side of the equation. We can also draw a line vertically through the equal sign to help us see the two sides of the equation. Remember, whatever you do to one side, you must do to the other side.</p>
+<p>So, we will begin by adding 13 to both sides to cancel out the -13; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1OQQqDMBD8iqTHUtPgRUuyR0%2F1EUFFQ5PdEgPx%2BV2LQqE9dg%2FDsDM7OzrYNBdr8LgYMaf0vEmZcy5zVVKcpGqaWnZseUN3F6ADwUVLRh0QlGKK27LYgnryFI04te2VR8D5MP5UVXUcg9mNn9n1rjpYmTlmI%2FaelrFASjY5QiMGyjg4OxFav6ToHuNXw%2BoPDeXxeqPsgxe%2BDURUNwEAAA%3D%3D" alt="negative 11 plus 13 equals negative 8 x down diagonal strike negative 13 plus 13 end strike" loading="lazy"></p>
+<p>This gives us the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3384WyMoHs3ShrDw7C6hspl0FkJVpBySAeu0A%2F3uxJWoAAAA%3D" alt="2 equals negative 8 x" loading="lazy">.</p>
+<p>Now we will divide both sides by -8. When we multiply or divide, we always take the sign of the number with it. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAKWPzQ7CIBCEX6XBs12rl9YAx57sQ5BaWyKwDcXQx3f768WDiRyGsMx8k%2BVWhS4ZrXGDYF0I%2FRUgxpjGS4q%2BhawocqjIMkt1Y5Lbh1c1XU6eOZBy6zGSYjKhajToBTuU5YkOk0fy4OT%2B%2BpsvBFgQsKFRijW2DpaGxtUGhyZxGFTQ6AR79XetWnTKDMHrZ8Pm8N754a9RGmo50lvvpb9S%2F9lub982hMku32H4N%2Fx8AQAA" alt="fraction numerator 2 over denominator negative 8 end fraction equals fraction numerator up diagonal strike negative 8 end strike x over denominator up diagonal strike negative 8 end strike end fraction" loading="lazy">.</p>
+<p>This will leave us with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3rSgxGUjl2RkCBfLALBMISx8ml29nC1WcaVcBZGWC5IBG2QEAKPtb0XkAAAA%3D" alt="negative 1 fourth equals x" loading="lazy"> which we can rewrite as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHs3ShrLSixGQglWdnCBTIA7NMICx9qJw%2ByEo7ABz2sWB5AAAA" alt="x equals negative 1 fourth" loading="lazy">.</p>
+<p>Now, we can check our answer by substituting it in place of x and evaluating the right side to see if it equals the left side. You can use a calculator to do this part if you so choose. When we substitute in our answer, we find that the right side becomes -11 which equals the left side -11. Therefore, we know we have the correct solution.</p>
+<p>Our solution is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHs3ShrLSixGQglWdnCBTIA7NMICx9qJw%2ByEo7ABz2sWB5AAAA" alt="x equals negative 1 fourth" loading="lazy">.</p>
+<h4><br>Example 2:</h4>
+<p>Solve the equation. Be sure to check your answer!</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMoDstJS85JTU4CMovxyIJlpVwGUyERTbGgMUa0PUaWP0JVvZwtVhaLeFKYeaLcdAMljbwOqAAAA" alt="negative 2 open parentheses x minus 13 close parentheses equals negative 15" loading="lazy"></p>
+<p><img id="224920" style="float: left;" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L02bIMGEquation2.jpg" alt="MAT07M03L02bIMGEquation2.jpg" width="223" height="251" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/224920" data-api-returntype="File" loading="lazy"> In this example, we find that we have a number on the outside of a parenthesis. Since we work the operations in reverse, the terms inside the parenthesis will be dealt with last, which means we need to deal with the number outside first.</p>
+<p>We have two options: 1. we can divide both sides by -2 since it is being multiplied by the parenthesis. 2. we can distribute the -2 to both terms inside the parenthesis using multiplication.</p>
+<p>The second option is the better choice for this example since dividing 15 by 2 will result in a fraction. So, we will begin by distributing the -2 to the terms inside the parenthesis to get the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMoDsjLtKoCsTLCsNkLWDCqdb2cLFUTWbGgKkdYHucEOAG7QSJyKAAAA" alt="negative 2 x plus 26 equals negative 15" loading="lazy">.</p>
+<p>Now, we can solve this similarly to how we solved the previous example. We will subtract 26 from both sides to get the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMoDsjLtKoCsTLCsLVQWWZ2JIUShPsg6OwCmb7DRdQAAAA%3D%3D" alt="negative 2 x equals negative 41" loading="lazy">.</p>
+<p>Then we divide both sides by -2 to get the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHstKKEpOBVFF%2BOVhYFyqcZ2diCGTm2QEJiBymCiMUBfowo%2FLt1JQrHA2soeoy7fKhlmbaFcGtR1OC010IdyBbCJHUB4WAHQC90u0UCAEAAA%3D%3D" alt="x equals fraction numerator negative 41 over denominator negative 2 end fraction space o r space x equals 41 over 2" loading="lazy">. Remember that two negatives in division equals a positive.</p>
+<p>For this problem, we can use a calculator to check our solution. We begin by substituting in our answer in place of x; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84IyMoDstJS85JTU0CMosRksIyJIVQKrkgfKqmPUJ1vp40wygyqId%2FOFiqIbJOhKcwUoEPsAADgeCe3AAAA" alt="negative 2 open parentheses 41 over 2 close parentheses plus 26 equals negative 15" loading="lazy">. We can use the version after we distribute it as this may make it easier to calculate. If we plug in the left side into our calculation we find that equals -15 and we have -15=-15 which is true and we know our solution is correct.</p>
+<p>Our solution is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHstKKEpOBVJ6diSFQJA%2FMNIKw9KGS%2BiCb7ABvZAO7cAAAAA%3D%3D" alt="x equals 41 over 2" loading="lazy">.</p>
+<h4><br>Example 3:</h4>
+<p>Solve the equation. Be sure to check your answer!</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3rSgxGUjl2ZkCBfLALEMjCFMfJplpVwHkZKLoAyozgOrIt7OFC5rDtAKtsgMAdA67wpkAAAA%3D" alt="negative 5 over 12 x minus 10 equals 7" loading="lazy"></p>
+<p><img id="224921" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L02bIMGEquation3.jpg" alt="MAT07M03L02bIMGEquation3.jpg" width="193" height="256" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/224921" data-api-returntype="File" loading="lazy"></p>
+<h4><br>Example 4:</h4>
+<p>Solve the equation. Be sure to check your answer!</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGNvpA0iY3384WyMoHstKKEpOBVFF%2BOVhYFyqcZ2dkBFeLEDSFimXaVQBZmXZAAqITU78JRClUgT7UIn2Qq%2B0AbPFc3rwAAAA%3D" alt="3 equals fraction numerator negative 22 minus 5 x over denominator negative 4 end fraction" loading="lazy"></p>
+<p><img id="224922" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L02bIMGEquation4.jpg" alt="MAT07M03L02bIMGEquation4.jpg" width="199" height="252" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/224922" data-api-returntype="File" loading="lazy"></p>
+<h4><strong><br>Conclusion</strong></h4>
+<p>Solving two-step linear equations might seem like a mystery at first, but with practice, you'll become a master detective! Remember to work the order of operations backward and always keep your equation balanced. Be sure to always check your answer, by substituting it back in and evaluating. This will help to ensure you have the correct solution!</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. Why is it important to isolate the variable when solving equations?</p>
+<p>2. What distinguishes a two-step equation from a one-step equation?</p>
+<p>3. How do we determine which operation to perform first when solving a two-step equation?</p>
+<p>4. Why is the order of operations important in solving two-step equations?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.02b &middot; Solving Two-Step Linear Equations</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.03a Solving One-Step Linear Inequalities</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Algebraic Linear Expressions, Equations, & Inequalities</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.03a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Algebraic Linear Expressions, Equations, & Inequalities</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.03a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving One-Step Linear Inequalities</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Addition Property of Inequality:</strong><span> If you add the same number to both sides of an equation, the equation remains true. For example, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3304tvcQayMkHCydBhPVBRtoBAEPWVSRZAAAA" alt="a greater than b" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3304byMoHiyXDxdTSS6zhwkm4leqDrLYDALhtgWmBAAAA" alt="a plus c greater than b plus c" loading="lazy">.</span></p>
+<p><span><strong>Associative Property:</strong> The way numbers are grouped does not change their sum or product.</span></p>
+<p><span><strong>Commutative Property:</strong> The order in which numbers are added or multiplied does not change their sum or product.</span></p>
+<p><span><strong>Division Property of Equality:</strong> If you divide both sides of an equation by the same nonzero number, the equation remains true. For example, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLIyMzEGiiQD5ZKgkjpg4y1AwB1Je1lXQAAAA%3D%3D" alt="a less or equal than b" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJNvpA0iY3305NucLIyMzAGiiQDxTIszMAsvLsgARQuR0ADHmlH10AAAA%3D" alt="c not equal to 0" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLN3BrIzQdLJCNLGBmZmSCkkgjo0Qc5xA4A0hDtsI8AAAA%3D" alt="a divided by c less or equal than b divided by c" loading="lazy">.</span></p>
+<p><span><strong>Equation:</strong> A mathematical statement that two expressions are equal, meaning they represent the same value.</span></p>
+<p><span><strong>Inequality Symbols:</strong> Symbols used to represent the relationship between two values. Common symbols include <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqOSXWNvpABpAACtsBANe6NmdFAAAA" alt="less than" loading="lazy">(less than), <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZq6SXWNvpABpAACtsBACkcwrlFAAAA" alt="greater than" loading="lazy"></span><span>(greater than), <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRmYm1jb6QA6QAErZAQDv6l1sSQAAAA%3D%3D" alt="less or equal than" loading="lazy"></span><span>(less than or equal to), and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRmam1jb6QA6QAErZAQCZC1LxSQAAAA%3D%3D" alt="greater or equal than" loading="lazy"></span><span>(greater than or equal to).</span></p>
+<p><span><strong>Inverse Operations:</strong> Operations that undo each other. Addition and subtraction are inverse operations, as are multiplication and division.</span></p>
+<p><span><strong>Linear Inequality:</strong> A mathematical statement that relates a linear expression to a value using inequality symbols. For example, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304byMoHsvLsLICsPLCYmnKFkZGZiTVcytAQIqcPsssOABa2qYtyAAAA" alt="x plus 8 less or equal than 11" loading="lazy"> or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87QRh9IglimEJY%2BTC7TrgLIyQSy8u3U0kusgZx8sEJLmEKgaXYAzjT5dHwAAAA%3D" alt="1 fifth x greater than 9" loading="lazy">.</span></p>
+<p><span><strong>Multiplication Property of Equality:</strong> If you multiply both sides of an equation by the same number, the equation remains true. For example, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3304tp8QayMkHCydBhPVBRtoBAKfzsz1ZAAAA" alt="a less than b" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLF3BrIzQdLJCMkckoQwkkE1OuDHGEHAPgWZDiLAAAA" alt="a cross times c less than b cross times c" loading="lazy">.</span></p>
+<p><span><strong>Number Line:</strong> A straight line on which every point corresponds to a real number. It's used to represent and compare numbers, including solutions to inequalities.</span></p>
+<p><span><strong>Solution Set for an Inequality:</strong> The set of all values that make the inequality true. For example, the solution set for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304tvcQayMkHcvLsjIGsPDsgAVRqBwCDXbgLWQAAAA%3D%3D" alt="x greater than 3" loading="lazy"> </span><span>includes all numbers greater than 3.</span></p>
+<p><span><strong>Substitution Property:</strong> If two quantities are equal, then one can be substituted for the other in any expression.</span></p>
+<p><span><strong>Rational Number:</strong> A number that can be expressed as a fraction <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq0y7RRh9IglhJEJY%2BVE4fZKgdADhBWX9bAAAA" alt="a over b" loading="lazy"> </span><span>where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> </span><span>and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpAEkgAxewAyB3Ai0IAAAA%3D" alt="b" loading="lazy"> </span><span>are integers, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpA0iY3305NucLIyMzAGiiQDxTIszMAsvLsgARQuR0AS%2BvhsF0AAAA%3D" alt="b not equal to 0" loading="lazy">.&nbsp;This includes whole numbers, fractions, and decimals that terminate or repeat.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be exploring how to solve one-step linear inequalities using addition, subtraction, multiplication, and division, interpret the solution sets, and represent the solution sets on a number line. We have previously looked at how to solve one-step linear equations. We will compare how solving inequalities is similar and different from solving linear equations.</p>
+<h4><strong><br>What is an Inequality?</strong></h4>
+<p><span>Inequalities are like equations, but instead of an equals sign, they use symbols to show the relationship between two expressions. These symbols include&nbsp; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqOSXWNvpABpAACtsBANe6NmdFAAAA" alt="less than" loading="lazy">(less than), <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZq6SXWNvpABpAACtsBACkcwrlFAAAA" alt="greater than" loading="lazy">(greater than), <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRmYm1jb6QA6QAErZAQDv6l1sSQAAAA%3D%3D" alt="less or equal than" loading="lazy">(less than or equal to), and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRmam1jb6QA6QAErZAQCZC1LxSQAAAA%3D%3D" alt="greater or equal than" loading="lazy">(greater than or equal to).</span><span>&nbsp;In this lesson, we'll learn how to solve one-step linear inequalities.</span></p>
+<h4><span><strong>What is a One-Step Linear Inequality?</strong> </span></h4>
+<p><span>A one-step linear inequality is a mathematical statement that relates a linear expression to a value using just one inequality symbol and requires only one step to solve. For example, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304XyMoHsvLszIGsPLCYWnqJNVzY0Agirg%2Byxw4AvtMr924AAAA%3D" alt="x minus 7 greater than 12" loading="lazy"> or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84YyMoDsjLtKoCsTLCsWk6JNVyBoSlEhT7IHjsAKfmlWm4AAAA%3D" alt="negative 3 x less than 15" loading="lazy">, where any inequality symbol can be used.</span></p>
+<h4><span><br>Solving Inequalities with Addition and Subtraction</span></h4>
+<p><span>Let's begin with watching this video on how to solve linear inequalities that include addition and subtraction.</span></p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M3 L3a P1.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M3 L3a P1.mp4" data-media-id="m-4Hidz9pnRQG9NXVBqrKGQgFLHtQVDwmd" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M3-L3a-P1.mp4" data-media-id="m-4Hidz9pnRQG9NXVBqrKGQgFLHtQVDwmd" data-media-type="video"></video></p>
+<p><strong><br>Steps to Solve One-Step Linear Inequalities</strong></p>
+<p>1. Identify the Inverse Operation:</p>
+<ul>
+<li>If the inequality involves addition, use subtraction.</li>
+<li>If the inequality involves subtraction, use addition.</li>
+</ul>
+<p>2. Apply the Inverse Operation:</p>
+<ul>
+<li>Use the inverse operation to both sides of the inequality to isolate the variable.</li>
+</ul>
+<p>3. Check Your Solution:</p>
+<ul>
+<li>Substitute the solution back into the original inequality to ensure it's correct.</li>
+</ul>
+<h4><br>Example 1</h4>
+<p>Solve the inequality. Represent the solution set on a graph.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbmNvpA0iY3305NucLIyMzEGiiQDxbQhbLy7AzN4Kq0oYKZdhVAVqYdkACaZgcATSMKpnwAAAA%3D" alt="7 less or equal than negative 16 plus x" loading="lazy"></p>
+<p><img id="229433" style="float: left;" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L03aIMGIneq1.jpg" alt="MAT07M03L03aIMGIneq1.jpg" width="231" height="205" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/229433" data-api-returntype="File" loading="lazy"> In this example, we will start by moving the -16 to isolate the variable x. Notice that we do not move what is necessarily on the left or right, just what is with the variable to isolate it.</p>
+<p>Since the 16 is negative, we need to add it as positive is the opposite of negative. So, we add 16 to both sides of the inequality.</p>
+<p>7+16 makes 23</p>
+<p>So, we find that the solution set is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGxjb6QMomN99OTbnCyMjMxBookA8UyLSrALIy7YAEUL0dAOpFUQpeAAAA" alt="23 less or equal than x" loading="lazy">.</p>
+<p>To help with graphing, we can flip the entire inequality solution to set to find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3305NucLIyMzUGiiQDxTIszMyBjLz7IAEUL0dANtmjHdeAAAA" alt="x greater or equal than 23" loading="lazy">.&nbsp;</p>
+<p>In graphing the solution set, we will use a closed circle to include 23 and we shade to the right for the values greater than 23.</p>
+<h4><br>Example 2</h4>
+<p>Solve the inequality. Represent the solution set on a graph.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGhjb6QMomN99OG8jKB7Iy7SqArEywmFp6iTVUOM%2FOGKJUH2SPHQAwLCkybgAAAA%3D%3D" alt="11 plus x greater than 3" loading="lazy"></p>
+<p><img id="229434" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L03aIMGIneq2.jpg" alt="MAT07M03L03aIMGIneq2.jpg" width="200" height="164" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/229434" data-api-returntype="File" loading="lazy"></p>
+<h4><span><br><br>Solving Inequalities with Multiplication.</span></h4>
+<p><span>Let's begin with watching this video on how to solve linear inequalities that include multiplication.</span></p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M3 L3a P2.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M3 L3a P2.mp4" data-media-id="m-69NZnJPwYRoAQq1qsXyzBQz5H8s5oH8p" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M3-L3a-P2.mp4" data-media-id="m-69NZnJPwYRoAQq1qsXyzBQz5H8s5oH8p" data-media-type="video"></video></p>
+<p><strong><br>Steps to Solve One-Step Linear Inequalities</strong></p>
+<p>1. Identify the Inverse Operation:</p>
+<ul>
+<li>If the inequality involves multiplication, use division.</li>
+</ul>
+<p>2. Apply the Inverse Operation:</p>
+<ul>
+<li>Use the inverse operation to both sides of the inequality to isolate the variable.</li>
+<li>Remember: If you multiply or divide by a negative number, you must reverse the inequality sign!</li>
+</ul>
+<p>3. Check Your Solution:</p>
+<ul>
+<li>Substitute the solution back into the original inequality to ensure it's correct.</li>
+</ul>
+<h4><br>Example 3</h4>
+<p>Solve the inequality. Represent the solution set on a graph.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3064CyMoEsvLt1NJLrIGcfDBHF8rKs7OAKNUHWWMHAAORak5tAAAA" alt="2 x greater than negative 8" loading="lazy"></p>
+<p><img id="229435" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L03aIMGIneq3.jpg" alt="MAT07M03L03aIMGIneq3.jpg" width="214" height="186" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/229435" data-api-returntype="File" loading="lazy"></p>
+<h4>Example 4</h4>
+<p>Solve the inequality. Represent the solution set on a graph.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84cyMoDsjLtKoCsTLCsWk6JNVQBslIjC4hafZCNdgDfASFeeAAAAA%3D%3D" alt="negative 7 x less than negative 28" loading="lazy"></p>
+<p><img id="229436" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L03aIMGIneq4.jpg" alt="MAT07M03L03aIMGIneq4.jpg" width="227" height="160" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/229436" data-api-returntype="File" loading="lazy"></p>
+<h4><span><br><br>Solving Inequalities with Division.</span></h4>
+<p><span>Let's begin with watching this video on how to solve linear inequalities that include division.</span></p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M3 L3a P3.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M3 L3a P3.mp4" data-media-id="m-3j8X9P51Nv8Rb3hGYrjegi2q4fNj47xU" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M3-L3a-P3.mp4" data-media-id="m-3j8X9P51Nv8Rb3hGYrjegi2q4fNj47xU" data-media-type="video"></video></p>
+<p><strong><br>Steps to Solve One-Step Linear Inequalities</strong></p>
+<p>1. Identify the Inverse Operation:</p>
+<ul>
+<li>If the inequality involves division, use multiplication.</li>
+</ul>
+<p>2. Apply the Inverse Operation:</p>
+<ul>
+<li>Use the inverse operation to both sides of the inequality to isolate the variable.</li>
+<li>Remember: If you multiply or divide by a negative number, you must reverse the inequality sign!</li>
+</ul>
+<p>3. Check Your Solution:</p>
+<ul>
+<li>Substitute the solution back into the original inequality to ensure it's correct.</li>
+</ul>
+<h4><br>Example 5</h4>
+<p>Solve the inequality. Represent the solution set on a graph.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067CRh9I2uTm2RkDWXl2QAIql2%2BnplxhZGRmYg0UywcL6EJZeXbmMMVAE%2B0A7IYI4IAAAAA%3D" alt="x over 3 less or equal than negative 7" loading="lazy"></p>
+<p><img id="229437" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L03aIMGIneq5.jpg" alt="MAT07M03L03aIMGIneq5.jpg" width="216" height="194" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/229437" data-api-returntype="File" loading="lazy"></p>
+<h4>Example 6</h4>
+<p>Solve the inequality. Represent the solution set on a graph.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3rSgxGUjl2RkCBfLALFMISx8ml2lXAeRkgrWppZdYQ3Xm2VnCFALNtQMAtLZ%2BaoYAAAA%3D" alt="negative 1 fifth x greater than 9" loading="lazy"></p>
+<p><img id="229438" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M03L03aIMGIneq6.jpg" alt="MAT07M03L03aIMGIneq6.jpg" width="221" height="161" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/229438" data-api-returntype="File" loading="lazy"></p>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p><span>Solving one-step linear inequalities is a foundational skill in algebra. By understanding the properties of inequalities and using inverse operations, we can easily find the solution set for any one-step inequality. As you practice, you'll become more confident in solving these types of problems. Always use the inverse operation to get the variable by itself. If you multiply or divide both sides of an inequality by a negative number, remember to reverse the direction of the inequality symbol. After solving, it's a good practice to check your solution by substituting it back into the original inequality.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is a one-step linear inequality, and how does it differ from a one-step equation?</p>
+<p>2. How do you solve a one-step inequality using inverse operations?</p>
+<p>3. When and why do you reverse the direction of the inequality sign?</p>
+<p>4. How can you represent the solution set of an inequality on a number line?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.03a &middot; Solving One-Step Linear Inequalities</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

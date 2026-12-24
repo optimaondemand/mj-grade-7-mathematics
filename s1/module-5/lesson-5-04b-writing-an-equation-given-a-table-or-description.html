@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.04b Writing an Equation Given a Table or Description</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Proportional Relationships</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.04b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Proportional Relationships</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.04b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Writing an Equation Given a Table or Description</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Constant of Proportionality:</strong> <span>The constant of proportionality is a specific number that relates two quantities in a proportional relationship. It's the value that you multiply one quantity by to get the other quantity in a proportion.</span></p>
+<p><span><strong>Equation:</strong> An equation is a mathematical statement that shows that two expressions are equal. It often includes variables (like x and y) and shows how these variables are related.</span></p>
+<p><span><strong>Linear Graph:</strong> A linear graph is a type of graph where the plotted points create a straight line. It represents a linear equation, showing a constant rate of change between the variables.</span></p>
+<p><span><strong>Origin:</strong> The origin is the point on a graph where the horizontal axis (x-axis) and the vertical axis (y-axis) intersect. It's the starting point (0,0) on a graph.</span></p>
+<p><span><strong>Proportional Relationship:</strong> A proportional relationship is a relationship between two quantities where the ratio between them remains constant. In simpler terms, if you increase one quantity, the other increases at a consistent rate, and the same is true if you decrease them.</span></p>
+<p><span><strong>Unit Rate:</strong> A unit rate is a rate with a denominator of one. It compares a quantity to one unit of another quantity. It's often used to make comparisons easier.</span></p>
+<p><span><strong>Variable:</strong> A variable is a symbol, usually a letter, used in math equations to represent a number that can change or vary. It's like a placeholder for a number we don't know yet or that can be different each time.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore writing equations of proportional relationships that are represented by a table of values or a written description. We previously reviewed how to find the constant of proportionality of a proportional relationship given these representations. When we write an equation, the first thing we need to find is the value of the constant of proportionality. This will be vital information needed to fully understand this lesson.</p>
+<p><br>Let's begin by reviewing proportional relationships, then watching a video on how to generate equations for proportional relationships.</p>
+<h4>Understanding Proportional Relationships</h4>
+<p>A proportional relationship is where two quantities increase or decrease at the same rate. This means the ratio between these quantities remains constant.</p>
+<h4>The Equation of a Proportional Relationship</h4>
+<p>The general form of an equation for a proportional relationship is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHi2VDxTLtKiAsfZDJdgAjbewGYAAAAA%3D%3D" alt="y equals k x" loading="lazy"> where;</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpAEkgAxewAsQQO2EIAAAA%3D" alt="y" loading="lazy"> is the dependent variable</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy"> is the independent variable</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbZNvpAEkgAxewAIBdVDEIAAAA%3D" alt="k" loading="lazy"> is the constant of proportionality</li>
+</ul>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07M05L04bVIDLesson.mp4" data-media-type="video" loading="lazy" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07M05L04bVIDLesson.mp4" data-media-id="m-5EYAmUEk5uUFi8bpK8xQgErQLeacAG2Q"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M05L04bVIDLesson.mp4" data-media-id="m-5EYAmUEk5uUFi8bpK8xQgErQLeacAG2Q" data-media-type="video"></video></p>
+<h4><br>Writing Equations from a Table of Values</h4>
+<p>1. Identify the Ratio - using the table of values identify the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BVE4fZKgdAEeQymxbAAAA" alt="y over x" loading="lazy"> for the pairs of values in the table.</p>
+<p>2. Determine the Constant of Proportionality - the ratio of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BVE4fZKgdAEeQymxbAAAA" alt="y over x" loading="lazy"> represents the constant of proportionality and the value of&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbZNvpAEkgAxewAIBdVDEIAAAA%3D" alt="k" loading="lazy">.</p>
+<p>3. Write the Equation - using the value of&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbZNvpAEkgAxewAIBdVDEIAAAA%3D" alt="k" loading="lazy"> from the previous step, write the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHi2VDxTLtKiAsfZDJdgAjbewGYAAAAA%3D%3D" alt="y equals k x" loading="lazy">.</p>
+<h4><br>Example 1</h4>
+<p>Writing the equation of the proportional relationship shown in the table of values.</p>
+<table style="border-collapse: collapse; width: 6.66361%; height: 146px;" border="1">
+<tbody>
+<tr>
+<td style="width: 49.9657%; text-align: center;"><strong>x</strong></td>
+<td style="width: 49.9657%; text-align: center;"><strong>y</strong></td>
+</tr>
+<tr>
+<td style="width: 49.9657%; text-align: center;">2</td>
+<td style="width: 49.9657%; text-align: center;">30</td>
+</tr>
+<tr>
+<td style="width: 49.9657%; text-align: center;">4</td>
+<td style="width: 49.9657%; text-align: center;">60</td>
+</tr>
+<tr>
+<td style="width: 49.9657%; text-align: center;">5</td>
+<td style="width: 49.9657%; text-align: center;">75</td>
+</tr>
+<tr>
+<td style="width: 49.9657%; text-align: center;">8</td>
+<td style="width: 49.9657%; text-align: center;">120</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>We will begin by finding the <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BVE4fZKgdAEeQymxbAAAA" alt="y over x" loading="lazy"> ratio for the values in the table.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87YwEYfSIGYRhCWPkwy384WyMkHyxmaQpUVFyQmpyrkZOalJhWlJmbbKuWlloN4SvrIppohTDWhnqnmpnBTTalnqqERwrEWlBqrD4oKOwAD3dlQkQEAAA%3D%3D" alt="30 over 2 equals 15
+60 over 4 equals 15
+75 over 5 equals 15
+120 over 8 equals 15
+" loading="lazy"></li>
+<li>We find the the value of k representing the&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BVE4fZKgdAEeQymxbAAAA" alt="y over x" loading="lazy"> ratio in the table is 15.</li>
+<li>Next, we can write the equation - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsDE2BzDywdAVEWh9ktB0AejAXGmEAAAA%3D" alt="y equals 15 x" loading="lazy">.</li>
+</ul>
+<p>We find that the equation of the proportional relationship represented in the table is&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsDE2BzDywdAVEWh9ktB0AejAXGmEAAAA%3D" alt="y equals 15 x" loading="lazy">.</p>
+<p>&nbsp;</p>
+<h4>Example 2</h4>
+<p>Let's say you're buying water bottles for a sports event. The table below shows the number of water bottles and the total cost. Find the constant of proportionality for the relationship.</p>
+<table style="border-collapse: collapse; width: 12.8353%; height: 135px;" border="1">
+<tbody>
+<tr style="height: 42px;">
+<td style="width: 49.9668%; text-align: center; height: 42px;"><strong>Water Bottles</strong></td>
+<td style="width: 49.9668%; text-align: center; height: 42px;">
+<p><strong>Total Cost </strong><strong>($)</strong></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="width: 49.9668%; text-align: center; height: 31px;">5</td>
+<td style="width: 49.9668%; text-align: center; height: 31px;">7.5</td>
+</tr>
+<tr style="height: 31px;">
+<td style="width: 49.9668%; text-align: center; height: 31px;">10</td>
+<td style="width: 49.9668%; text-align: center; height: 31px;">15</td>
+</tr>
+<tr style="height: 31px;">
+<td style="width: 49.9668%; text-align: center; height: 31px;">15</td>
+<td style="width: 49.9668%; text-align: center; height: 31px;">22.5</td>
+</tr>
+<tr>
+<td style="width: 49.9668%; text-align: center;">20</td>
+<td style="width: 49.9668%; text-align: center;">30</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>To find the constant of proportionality, we need to identify the independent (x value) variable and the dependent (y value) variable. The total cost will depend on how many water bottles are bought. So, the number of water bottles is the independent or x-variable. The total cost is the dependent or y-variable.</li>
+<li>We can use any of the x-y pairs from the table to find the constant of proportionality. For example, let's use the pair (10, 15) or (20, 30).</li>
+<li>The constant of proportionality is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BTC7fzhbIyUcozrMzNAWK5EGYBhAmPuXGcNVGGIrVlCscDayhOjLt8uHOKIKy0JQAbYSalm%2BnBxczhZkL9JgdAAOrWzEHAQAA" alt="y over x equals 15 over 10 equals 3 over 2 space o r space 1.5" loading="lazy"></li>
+<li>The constant of proportionality 1.5 means that each water bottle costs $1.50.</li>
+<li>Next, we use this value to write the equation of the proportional relationship - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsDIGsPLCYHlzMFCqWaVcB0aEPss0OAIPygqZ0AAAA" alt="y equals 1.5 x" loading="lazy">.</li>
+</ul>
+<p>The equation of the proportional relationship represented in the table is&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsDIGsPLCYHlzMFCqWaVcB0aEPss0OAIPygqZ0AAAA" alt="y equals 1.5 x" loading="lazy">.</p>
+<h4><br>Writing Equatons from Written Descriptions</h4>
+<p>1. Understand the description - read the description to identify the information given. The description will identify the porportional relationship between the quantities.</p>
+<p>2. Identify the variables - determine which quantity is the independent variable, x, ad which quantity is the dependent variable, y.</p>
+<p>3. Determine the constant of proportionality - use the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BVE4fZKgdAEeQymxbAAAA" alt="y over x" loading="lazy"> once the variables are identified using the information in the descripton to calculate the constant of proportionality, k.</p>
+<p>4. Write the equation - use the constant of proportionality, k, to write the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHi2VDxTLtKiAsfZDJdgAjbewGYAAAAA%3D%3D" alt="y equals k x" loading="lazy">.</p>
+<h4><br>Example 3</h4>
+<p>On two different trips to the store, you bought apples. On the first trip, you bought 2 pounds (lbs) of apples for $5. On the second trip, you bought 3 lbs of apples for $7.50. The cost of the apples is proportional to the pounds of apples purchased. What is the constant of proportionality for the cost per pound of apples?</p>
+<ul>
+<li>To find the constant of proportionality, we can identify the x-y pairs. Since we are looking for cost per pound, then the cost is the independent (y) variable and the pounds are the dependent (x) variable.</li>
+<li>2 pounds for $5 is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMzstEHkja5%2BXY6QFY%2BmKWmXOFoYA3l5tmZQpToQ%2FToI8xAUwnmGhlaGlljNymtKDEZ2UCE7fowuXw7W7i1CJfpYToF6CE7AB1KT%2B%2F%2FAAAA" alt="open parentheses 2 comma space 5 close parentheses space rightwards arrow space 5 over 2 equals 2.5" loading="lazy"></li>
+<li>3 pounds for $7.50 is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMzttEHkja5%2BXY6QFY%2BmKWmXOFoYA3l5tmZw5XowcVMIWL6EHP0Eeai6QZzjQwtjayxm55WlJiM5BrCViGcrA%2FTnG9nC1dshM8AYCjYAQDAbLVbNAEAAA%3D%3D" alt="open parentheses 3 comma space 7.5 close parentheses space rightwards arrow space fraction numerator 7.5 over denominator 3 end fraction equals 2.5" loading="lazy"></li>
+<li>We find that the constant of proportionality is 2.5.</li>
+<li>Next, we write the equation - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsjICsPLCYHlzMFCqWaVcB0aEPss0OAI7ptm90AAAA" alt="y equals 2.5 x" loading="lazy">.</li>
+</ul>
+<p>The equation of the proportional relationship represented in the description is&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsjICsPLCYHlzMFCqWaVcB0aEPss0OAI7ptm90AAAA" alt="y equals 2.5 x" loading="lazy">.</p>
+<p>&nbsp;</p>
+<h4><strong>Conclusion</strong></h4>
+<p>Writing equations for proportional relationships from tables and descriptions is a key skill in math. It helps you understand how different quantities are related and predict changes. Remember to find the constant ratio, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BVE4fZKgdAEeQymxbAAAA" alt="y over x" loading="lazy">, that represents the constant of proportionality, k, in the equation of a proportional relationship. The equation for a proportional relationship is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHi2VDxTLtKiAsfZDJdgAjbewGYAAAAA%3D%3D" alt="y equals k x" loading="lazy">. When working with real-world examples, make sure that you identify the independent and dependent variables. Read descriptions carefully to understand which quantity is depending on the other to identify the x and y variables.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. <span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">How can you write an equation based on data presented in a table?</span></p>
+<p>2. What steps are involved in translating a verbal description into a mathematical equation?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.04b &middot; Writing an Equation Given a Table or Description</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

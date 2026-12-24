@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.02a Solving Problems with Percent Increase, Decrease, and Error</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Percentages & Proportional Reasoning</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.02a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Percentages & Proportional Reasoning</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.02a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Problems with Percent Increase, Decrease, and Error</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Discount: </strong><span>A reduction in the original price of an item. It's often given as a percentage of the original price. If a $100 shirt has a 20% discount, you'll save $20 and pay only $80.</span></p>
+<p><strong>Fee: </strong>An additional charge or payment for a particular service or item. When you buy concert tickets online, there might be a $5 service fee.</p>
+<p><strong>Markup: </strong>The amount added to the cost of a product to determine its selling price. It's often used by stores to make a profit.&nbsp;If a store buys a toy for $10 and sells it for $15, the markup is $5.</p>
+<p><strong>Percent Change: </strong>The amount, usually expressed as a percentage, that a number increases or decreases compared to its original value. If your weekly allowance goes from $10 to $12, the percent change is 20% increase.</p>
+<p><strong>Percent Decrease: </strong>The percentage by which a number has been reduced compared to its original value.&nbsp;If a $100 item is now $80, there's a 20% percent decrease.</p>
+<p><strong>Percent Error: </strong>The difference between an estimated value and the actual value, expressed as a percentage of the actual value.&nbsp;If you guess a jar has 120 candies but it actually has 100, your percent error is 20%.</p>
+<p><strong>Percent Increase: </strong>The percentage by which a number has been increased compared to its original value.&nbsp;If your math score goes from 70 to 85, there's a 21.4% percent increase.</p>
+<p><strong>Principal: </strong>The initial amount of money borrowed or invested, before any interest has been added or subtracted.&nbsp;If you deposit $100 in a bank, that's your principal.</p>
+<p><strong>Interest Rate: </strong>The percentage of the principal that is added or paid over a certain period of time.&nbsp;If you have $100 in a bank account with a 5% annual interest rate, you'll earn $5 in interest in one year.</p>
+<p><strong>Sales Tax: </strong>An additional amount of money, usually a percentage, added to the price of goods or services, which goes to the government.&nbsp;If you buy a toy for $10 and there's a 10% sales tax, you'll pay an extra $1 in tax.</p>
+<p><strong>Simple Interest: </strong>Interest calculated only on the principal, or on the portion of the principal which remains unpaid.&nbsp;If you invest $100 at a 5% simple interest rate for 2 years, you'll earn $10 in interest.</p>
+<p><strong>Tip: </strong>An extra amount of money given to someone (like a waiter or hairdresser) for their service, usually a percentage of the total bill.&nbsp;If your restaurant bill is $50 and you leave a 20% tip, you'll give an extra $10.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In tody's lesson, we will be exploring percent change which includes percent incrase, percent decrease, and percent error. In everyday real life situations, we deal with percent change in finding discounts or markups. In statistics and business, they deal with percent error when making estimates for various situations. It is important to understand how to find percent change for various situations. <span>Percentages are everywhere! From discounts at stores to grades in school, understanding percentages is crucial.</span></p>
+<h4><strong><br>Percent Change</strong></h4>
+<p><span>Percent change tells us how much something has increased or decreased in comparison to its original amount.</span></p>
+<p><span>Now, let's look at the formula for percent change, what percent change represents and how to determine if it is a percent increase or decrease.</span></p>
+<p><span><strong>Formula:</strong></span></p>
+<p><span><strong><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAM2SMQ%2BCMBCF%2F4rB6CYHcVAUmhgdRZ3cCSI0gdbUmvLzLRVqlDMOLi7t177Ly%2BtdwyqRxaCuSnaNnELKywJAKeWqqctFDn4QzCHWJWaJtw4JK0oOIei1ocySsJQiKrMkW%2BJkPKxX3lIfuRHWtqSwlCAGec%2F%2BzYqTyNKLcM5Ymp0aEEmqN8GV8dkhgdWnmEckXGnp9j3cBA9HyR7pJUWeTZGm9LP8Ghza9nRN%2Bst00I4SnrM1zptZ58yI73mamZFGj1toPj25A%2FzETev7AgAA" alt="P e r c e n t space C h a n g e space equals space open parentheses fraction numerator N e w space V a l u e space minus space O r i g i n a l space V a l u e over denominator O r i g i n a l space V a l u e end fraction close parentheses cross times 100 percent sign" loading="lazy"></strong></span></p>
+<p>When you find the percent change, you can determine if the change is a decrease or an increase.</p>
+<ul>
+<li>If the percent is negative, then the change is a decrease.</li>
+<li>If the percent is positive, then the change is an increase.</li>
+</ul>
+<h4><span><strong><br>Example 1</strong></span></h4>
+<p><span>Last year, a middle school had 2,057 students. This year the school has 1,872 students. </span></p>
+<p><span>What is the percent change in the number of students at the school? Round to the nearest tenth of a percent if necessary. Is the percent change an increase or decrease?</span></p>
+<p style="padding-left: 40px;"><span>Let's begin by identifying the original value and the new value to substitute into the formula. The original value is what the student population was previously, which was 2,057.</span></p>
+<p style="padding-left: 40px;"><span>The new value is what the student population is now, which is 1,872.</span></p>
+<p style="padding-left: 40px;"><span>You may notice that the student population is less than it previousl was, making this a percent decrease. Therefore, we should find a negative percent from the formula.</span></p>
+<p style="padding-left: 40px;"><span>Now, we will substitute in the values to the formula.</span></p>
+<p style="padding-left: 40px;"><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAG2QzQ6CMBCEX8Vg4k22YAwosInRoyS%2BAkEEE2lNbVIe36Xg%2Bsdl%2BnVndpo0bQvTzLr2Jh%2BZ1xhz3wJYa3278pWuIdhsYsgp4iQ%2Fepi2VzylQNpTxaSZyglXMpmRFC7m3U4kdFXO2HOkYSomCuq%2F%2Bp8qhRnTl3GpZFmde9BFSYdWllRiEEchRaTbWI5hiaFYR8MYOPo5G1rgXeueO0QJNwRCvML0e%2FgE6Z%2B2ZmwBAAA%3D" alt="P e r c e n t space C h a n g e space equals space open parentheses fraction numerator 1872 minus 2057 over denominator 2057 end fraction close parentheses cross times 100" loading="lazy"></span></p>
+<p style="padding-left: 40px;"><span>Now we will calculate the percent change.</span></p>
+<p style="padding-left: 40px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAOWU3Y6CMBCFX8Vg9E5a8K8VmMTsXmqyr1CxglFaU0nq49sCllVJvFZvpmfmDIf0CyEuWJn3LsVRnBMvL8vTAiGtta%2FHvlQZCiglaG1WqrJeeRAXe%2FiLkalWcaeUU2mHK5wqGyVh2L8scWRaWRk%2FbiV3inUEZE%2FxD1ESEqfujB0XKd9aoVhqDiV1tTRqfAEBmRotwJTaFBDi6fw2q59DbVD1gt951AZgXC8X5xNLee%2B4F3yjODsknuDadh76CITP7G4Xl%2BC3M0LpeEZwcEf1mwH%2BJ0Y6iFlebjxoxm%2BOwrRhOCHRayK06xt6xIHsLwuu%2FyGt3rkEAAA%3D" alt="P e r c e n t space C h a n g e space equals space open parentheses fraction numerator negative 185 over denominator 2057 end fraction close parentheses cross times 100
+P e r c e n t space C h a n g e space equals space open parentheses negative 0.089936801 close parentheses cross times 100
+P e r c e n t space C h a n g e space equals space minus 8.9936 percent sign
+P e r c e n t space C h a n g e space almost equal to space minus 9.0 percent sign" loading="lazy"></p>
+<p>We find that the percent change rounded to the nearest tenth of a percent is -9.0%. It is important to write it as 9.0 and not 9 to show it was round to the nearest tenth and not the nearest whole.</p>
+<p>We also can determine the percent change is a decrease.</p>
+<p><br>Next, we will explore what percent increase and percent decrease is and how to calculate them. Let's watch this video on where percent increae and decrease shows up in real-world scenarios and how to calculate them.</p>
+<p>(myrec)</p>
+<p>&nbsp;</p>
+<h4><strong>Percent Increase</strong></h4>
+<p>This tells us by what percentage a number has increased.</p>
+<p><strong>Formula:</strong></p>
+<p><strong><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAM2T0QqCMBSGXyUMusujdFGWDoRugqxeQcx0oFtMYz5%2Bc%2BmkPEI3QTfbt53Dv%2F%2BcbX4Z1%2FmsKQtWBVZe1%2FctgJTSliubiwxcz9tApFL0EB0t4peUXHxQY0upIWEoQaLMUN0RJ4t5Ezo7teQ6cECSE0R%2BEI0NVaPohzwngaG3wC1lSXptQcSJmgSXWueEnCentJe4NiVnxD81lCF7DKmueBF05nqLvxCHrg8wNEYXtV%2F3RTHiOo5ihtXLR5a%2BbPdPL5%2BS0KSUhgavj%2Bln%2Bnc9h%2Fa%2FkicXh9zstgMAAA%3D%3D" alt="P e r c e n t space I n c r e a s e space equals space open parentheses fraction numerator N e w space minus space O r i g i n a l over denominator O r i g i n a l end fraction close parentheses cross times 100 space o r space open parentheses fraction numerator I n c r e a s e space A m o u n t over denominator O r i g i n a l end fraction close parentheses cross times 100" loading="lazy"></strong></p>
+<h4><strong><br>Percent Decrease</strong></h4>
+<p>This tells us by what percentage a number has decreased.</p>
+<p><strong>Formula:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAM2T0QqCMBSGXyUMusujdFGWDgQvs3oFMcuBbqGL%2BfjNpZPyCN0I3Wzf%2FLff%2F5ypXyYiXzRlwerAyoV47AGklLbc2Ly6g%2Bt5O4jVFj3ER4v4JSUXH9TYUmaoMpQiKjMkOuJktWxC56CWXAsRcixF7Ac1MVSP1C97TgJDH8ItY2l2baFKUjVVXGqfE%2FI%2BOeW9xr0pOSP5qaE78owh1RVvgi5cH3EOc%2Bj6AENjdFHRti%2BKEddxFDOsXj6K9GO7Z718SkKzpTQ0ZH1Of6Z%2F13No%2F1fyAsfJlx62AwAA" alt="P e r c e n t space D e c r e a s e space equals space open parentheses fraction numerator N e w space minus space O r i g i n a l over denominator O r i g i n a l end fraction close parentheses cross times 100 space o r space open parentheses fraction numerator D e c r e a s e space A m o u n t over denominator O r i g i n a l end fraction close parentheses cross times 100" loading="lazy"></p>
+<h4><br>Example 2</h4>
+<p>Last month, Tina planted a tree in her backyard that measured at 25 inches tall. She measured it again now after a month of growing and the tree measured at 33.75 inches tall.</p>
+<p>What is percent increase of growth in the tree?</p>
+<p style="padding-left: 40px;">We can begin by finding the amount of increase in the height of the tree. To find this, we will subtract the current height minus the original height; 33.75 - 25 = 8.75.</p>
+<p style="padding-left: 40px;">Now, we can substitute into the formula to caluclate the percent.</p>
+<p style="padding-left: 40px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1S0QqCMBT9lTDq0TuTUFMHQS9BQr8gyzLILeZgfn5z2hVrL0Evd%2Bfec%2B6552FZU6p60TUP3uZerdRzB6C19nXoC3mDIEliKIzEluLk0ay503MGpvaoQiQRMQfLEakRCbpednuSmlZY4ugQM4f9ZFoiar%2FYD3tBc0Qz4lpxVl16IEtmHim0qZzGhudW7o9KTqPtMARUbXAyrMPkZ%2B8cohS3A0LQ88ds73PEESqch%2FpvgsnetKthCP2PoS%2Fpj1NeOAIAAA%3D%3D" alt="P e r c e n t space I n c r e a s e space equals space open parentheses fraction numerator 8.75 over denominator 25 end fraction close parentheses cross times 100 space equals space open parentheses 0.35 close parentheses cross times 100 space equals space 35 percent sign" loading="lazy"></p>
+<p>We find the the perent increase in the tree's growth is 35%. If the tree continues to grow at this rate, we can take its current height and multiply by 1.35 to find how tall it will be next month.</p>
+<h4><br>Example 3</h4>
+<p>This week, Janice ran for a total of 45 minutes. Last week, she ran for a total of 72 minutes. Find the percent decrease in her running time. Round to the nearest whole percent if necessary.</p>
+<p style="padding-left: 40px;">We will begin by finding the difference or decrease in her running time. We will subtract the minutes she ran this week minus the minutes she ran last week; 45 - 72 = -27.</p>
+<p style="padding-left: 40px;">Now, we can substitute the values into the formula to calculate the percent.</p>
+<p style="padding-left: 40px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJWS0Q6CIBSGX6XZ6lIUc2gpW5uXufUKjizbEhqy4eMHpFDGTTeH7%2FD%2F5z9jo%2Bgb0a3G%2FkGHMuiEeO4BkFKGMgkZv4E4zzNQK4sp9SnARX%2FH5wKoqqm1xC0Rj0otiYkY3q7HY3RQLTNC5RkjnninNpaGH3URz3Bp6Uu4tpS0Fw28IeqgGCIlUYMIvhFMKnB2E1OhOYbiOIqmObfLujmTxuQsoR1MUDpvMbZ%2Fl%2BgET2xq7zafL4dwl7m8JFu6gP4P%2BAVyFBjMFgIAAA%3D%3D" alt="P e r c e n t space D e c r e a s e space equals space open parentheses 27 over 72 close parentheses cross times 100 equals open parentheses 0.375 close parentheses cross times 100 equals 37.5 percent sign almost equal to 38 percent sign" loading="lazy"></p>
+<p>We find that the percent decrease in her run time is approximately 38%.</p>
+<p><br>Now we will explore percent error by watching the video on what percent error is and how to calculate it.</p>
+<p>(myrec)</p>
+<h4><strong>Percent Error</strong></h4>
+<p>When we estimate or predict a value, percent error tells us how accurate our estimate or prediction was compared to the actual value.</p>
+<p><strong>Formula:</strong></p>
+<p><strong><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAMWTwQuCMBTG%2FxUx6pZTOpSlA6FuCZ26i64UdBNdzEN%2FfHPW03J2CrqM3%2FaN773vsXlFxFOjKXJa%2B2bKeblFSAhhiZXFqityXHeDQnlFLeHRxF6R4ZOH5NoSAaqAYo1KgfiTGF7MmsDeyS1TwkFj1RMbnX0YMOwDvQkXQmOStFBFMewNVhLqm3fTiHNWk5akVjGhagSaMBzoBhQB5VOxzl8uD63IVKylPtZwYLWmyQyo0HTAR3UznPwoAurGiPrJ%2F3%2BsfU%2FqEQx6U8779cuZYse2JVMlzbtT1H4S%2FADhNybzKwMAAA%3D%3D" alt="P e r c e n t space E r r o r space equals space open parentheses fraction numerator open vertical bar A c t u a l space V a l u e space minus space E s t i m a t e d space V a l u e close vertical bar over denominator A c t u a l space V a l u e end fraction close parentheses cross times 100 percent sign" loading="lazy"></strong></p>
+<h4><strong><br></strong>Example 4</h4>
+<p>Heather estimates that it will take her 35 minutes to complete her homework. It only takes her 23 minutes to complete her homework.</p>
+<p>What is the percent error in her estimation? Round to the nearest hundredth of a percent if necessary.</p>
+<p style="padding-left: 40px;">Let's identify the actual time and the estimate time to substitute into the formula.</p>
+<p style="padding-left: 40px;">The actual is 23 minutes. The esitmated is 35 minutes. She took less time than she anticipated. Now, let's substitute into the formula and caluclate.</p>
+<p style="padding-left: 40px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAO2V0W6CMBSGX4V0cXfj0DKjDGiyxN3NZK%2FAap1GaEkhqRc%2B%2FFqshTEutkujN81%2Fzt%2F%2B5XyBkFVFuwuOVSmaHO3atn4B0FqHOg6l%2BgKcJEtYmy3dsn5HNKv29CMDs1rFvVJesQlXeNU6Jenjw%2FE1Sk0pO%2BNtIqpX8ldvFCBp7tUPY8sF4xsrVMF8HciaixydUMBK2XCrjKekNqugJDaHRZf15GIEjefnJpy3QZ%2FcHwB3y8DsHme1SH0OjiKX3tQF40G5F%2FxT8eKQI8G1rRDcAuYhW0zubP%2FOtud1xzPEc%2Fl8L0NKGvrR5wQv4gR7WOP37EZYWRATdIZsTGvmjKuc3JSEPC%2FTfwIYDw%2F2z0i%2FAYc7q%2BwgBwAA" alt="P e r c e n t space E r r o r space equals space open parentheses fraction numerator open vertical bar 23 minus 35 close vertical bar over denominator 23 end fraction close parentheses cross times 100
+P e r c e n t space E r r o r space equals space open parentheses fraction numerator open vertical bar negative 12 close vertical bar over denominator 23 end fraction close parentheses cross times 100
+P e r c e n t space E r r o r space equals space open parentheses 12 over 23 close parentheses cross times 100
+P e r c e n t space E r r o r space equals space open parentheses 0.52173913 close parentheses cross times 100
+P e r c e n t space E r r o r space equals space 52.173913 percent sign
+P e r c e n t space E r r o r space almost equal to space 52.17 percent sign" loading="lazy"></p>
+<p>We find that the percent error is approximately 52.17%.</p>
+<h4><strong><br>Conclusion</strong></h4>
+<ul>
+<li>Always identify what you're trying to find: Is it a percent increase, decrease, change, or error?</li>
+<li>Use the formulas as a guide, but remember to understand the logic behind them.</li>
+<li>Double-check your calculations, especially when working with multi-step problems.</li>
+</ul>
+<p><span>Understanding percentages and how they work in real-world scenarios is a valuable skill. By mastering percent change, increase, decrease, and error, you'll be better equipped to interpret and analyze everyday situations.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How do you differentiate between percent increase and percent decrease?</p>
+<p>2. Why is understanding percent error important in real-world scenarios?</p>
+<p>3. How can you apply the formulas for percent increase, decrease, and error to solve problems?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.02a &middot; Solving Problems with Percent Increase, Decrease, and Error</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

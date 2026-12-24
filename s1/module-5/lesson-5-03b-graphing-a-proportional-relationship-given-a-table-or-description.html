@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.03b Graphing a Proportional Relationship Given a Table or Description</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Proportional Relationships</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.03b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Proportional Relationships</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.03b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Graphing a Proportional Relationship Given a Table or Description</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Constant of Proportionality:</strong> The constant of proportionality is a number that shows the relationship between two quantities that are proportional to each other. It is the value you multiply one quantity by to get the other in a proportional relationship. It is the ratio of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BVE4fZKgdAEeQymxbAAAA" alt="y over x" loading="lazy"> from a table of values or a graph. In an equation like <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsjIGsPLBsBURWH2SyHQCaxoOGYAAAAA%3D%3D" alt="y equals 3 x" loading="lazy">, the value 3 represents the constant of proportionality for the relationship. This means that for every 1 unit increase in x, there is a 3 unit increase in y.</p>
+<p><strong>Equation:</strong> <span>An equation is a mathematical statement that shows that two expressions are equal. It often includes variables (like x and y) and shows how the two variables are related. Like the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3384WyMoHsvLsjIGsPLBsBURWH2SyHQCaxoOGYAAAAA%3D%3D" alt="y equals 3 x" loading="lazy">.</span></p>
+<p><span><strong>Graph:</strong> A graph is a visual representation of data or relationships between numbers. It's drawn on a grid with two axes (horizontal and vertical) and can show how one quantity changes in relation to another.</span></p>
+<p><span><strong>Proportional Relationship:</strong> A proportional relationship is a relationship between two quantities where the ratio of one quantity to the other remains constant. In a graph, it's represented by a straight line that passes through the origin. For example, If 4 apples cost $2, then 8 apples cost $4, showing a proportional relationship where the constant of proportionality is for every 2 apples it costs $1.</span></p>
+<p><span><strong>Origin:</strong> The origin is the point on a graph where the horizontal axis (x-axis) and the vertical axis (y-axis) intersect. It's the starting point (0,0) on a graph.</span></p>
+<p><span><strong>Table of Values:</strong> A table of values is a set of numbers organized in rows and columns that shows the relationship between different variables. It's often used to find patterns or to organize data before graphing.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore graphing proportional relationships from a table of values and a written description. We learned in the previous lesson that all proportional relationships go through the origin and we can use a table of values generated from an equation or the constant of proportionality to plot points to create the line that represents the proportional relationship on a graph. We will use this knowledge to explore other representations of proportional relationships and generate their graphs from these representations.</p>
+<p><br>Let's begin by reviewing proportional relationships. Then we will watch a video on exploring the graphs of proportional relationships when given a table of values and a written description.</p>
+<h4>What is a Proportional Relationship?</h4>
+<p>A <strong>proportional relationship</strong> is a special kind of relationship between two quantities where the ratio of one quantity to the other is constant. This means if you increase one quantity, the other increases at the same rate, and the same is true if you decrease them.</p>
+<h4>The Constant of Proportionality</h4>
+<p>The <strong>constant of proportionality</strong> is the number that connects two quantities in a proportional relationship. It's like the "magic number" that helps you convert one quantity into the other. For example, if 4 apples cost $2, then 8 apples cost $4. Here, the constant of proportionality is 0.5, because each apple costs $0.5.</p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07M05L03bVIDLesson.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07M05L03bVIDLesson.mp4" data-media-id="m-3qy1jBpDSmtkPFPTLVVdnYo3tVwjVvb" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M05L03bVIDLesson.mp4" data-media-id="m-3qy1jBpDSmtkPFPTLVVdnYo3tVwjVvb" data-media-type="video"></video></p>
+<p><br>We learned in the previous lesson that we can plot the points of ordered pairs that represent a proportional relationship, and then connect them with a straight line that runs through the origin to create the graph of a proportional relationship. Let's review graphing a proportional relationship given a table of values.</p>
+<h4><br>Graphing using a Table of Values</h4>
+<p>Example 1</p>
+<p>Graph the proportional relationship represented by the table of values.</p>
+<table style="border-collapse: collapse; width: 6.9384%; height: 80px;" border="1">
+<tbody>
+<tr>
+<td style="width: 49.9657%; text-align: center;"><strong>x</strong></td>
+<td style="width: 49.9657%; text-align: center;"><strong>y</strong></td>
+</tr>
+<tr>
+<td style="width: 49.9657%; text-align: center;">-4</td>
+<td style="width: 49.9657%; text-align: center;">12</td>
+</tr>
+<tr>
+<td style="width: 49.9657%; text-align: center;">-1</td>
+<td style="width: 49.9657%; text-align: center;">3</td>
+</tr>
+<tr>
+<td style="width: 49.9657%; text-align: center;">2</td>
+<td style="width: 49.9657%; text-align: center;">-6</td>
+</tr>
+<tr>
+<td style="width: 49.9657%; text-align: center;">3</td>
+<td style="width: 49.9657%; text-align: center;">-9</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>We will begin with plotting the points in the table on a coordinate plane. We can also add the point (0, 0) since we know all proportional relationships must go through the origin.</li>
+<li><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/dxwd4lb9ih?embed" width="500" height="500" loading="lazy"></iframe></li>
+<li>Now, we will draw the line through the plotted points to create the line representing the graph of the proportional relationship.</li>
+<li><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/clb0tu2vv0?embed" width="500" height="500" loading="lazy"></iframe></li>
+</ul>
+<p><br>Now, we will explore written descriptions of proportional relationships and use this information to generate a graph of the relationship.</p>
+<p>Example 2</p>
+<p>You are planning a road trip and need to know the fuel efficiency of your car. You know that you can drive 60 miles on 2 gallons of gas and 90 miles on 3 gallons. Create a graph that represents the fuel efficiency of your car.</p>
+<ul>
+<li>To create the graph representing this relationship, we need to identify the independent, x-variable, and the dependent, y-variable. The amount of miles that can be driven would depend on the amount of fuel in the tank.</li>
+<li>Independent variable (x) = gallons of fuel</li>
+<li>Dependent variable (y) = miles driven</li>
+<li>This allows us to turn the given information into ordered pairs; (2,60) and (3,90).</li>
+<li>We can also find the constant of proportionality or ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq067SRh9IglgVEJY%2BVE4fZKgdAEeQymxbAAAA" alt="y over x" loading="lazy"> for the relationship which will be <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87MwEYfSIGYRhCWPkwy384WyMlHVm2MUG2IUzVCmT7IYXYAr2r2A58AAAA%3D" alt="60 over 2 equals 30 over 1 equals 30" loading="lazy">.</li>
+<li>We also know the point (0,0) is where the relationship will begin since it is proportional.</li>
+<li>Now, we can plot the points to begin generating the graph of the relationship.</li>
+<li><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/tix0mr3w0w?embed" width="500" height="500" loading="lazy"></iframe></li>
+<li>Now, we will connect the 3 points with a line to represent the graph of the proportional relationship.</li>
+<li><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/lmnhs0b2jm?embed" width="500" height="500" loading="lazy"></iframe></li>
+</ul>
+<p><br>Example 3</p>
+<p><span>You have a recipe for a cake that serves 4 people and requires 2 cups of flour. You adjust the recipe to serve 6 people that require 3 cups of flour. Create a graph that represents the proportional relationship.</span></p>
+<ul>
+<li><span>We will begin by establishing the independent variable, x, and the dependent variable, y.</span></li>
+<li><span>The cups of flour depend on the number of servings.</span></li>
+<li><span>Independent variable (x) = number of servings</span></li>
+<li><span>Dependent variable (y) = cups of flour</span></li>
+<li><span>Now we can create ordered pairs to represent the given information, (4, 2) and (6, 3), and of course (0, 0) since it is a proportional relationship.</span></li>
+<li><span>Plot the points to begin generating the graph.</span></li>
+<li><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/5fx5atsjc3?embed" width="400" height="400" loading="lazy"></iframe></li>
+<li>Last, we will draw a line through the plotted points that will represent the graph of the proportional relationship.</li>
+<li><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/bguivogph5?embed" width="400" height="400" loading="lazy"></iframe></li>
+</ul>
+<h4><br><strong>Conclusion</strong></h4>
+<p>Proportional relationships can be represented in various forms. An equation, a graph, a table of values, or a written description. We have been exploring how all these forms are connected and the information each form can tell us about the relationship. Many real-world situations represent proportional relationships like fuel efficiency, recipes, and buying and selling products. It is important we understand the components of a proportional relationship, how to generate graphs representing these relationships, and how to use the graph to understand additional information.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How do you determine if a table represents a proportional relationship?</p>
+<p>2. What are the key steps in graphing a proportional relationship from a table or description?</p>
+<p>3. How can graphs help in understanding real-world proportional relationships?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.03b &middot; Graphing a Proportional Relationship Given a Table or Description</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

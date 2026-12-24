@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2.01a Adding and Subtracting Integers</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 2</div>
+        <div style="font-size: 13px; color: #666;">Operations on Rational Numbers</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">2.01a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Operations on Rational Numbers</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">2.01a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Adding and Subtracting Integers</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Absolute Value</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">: The distance of a number from zero on the number line.</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"><strong>Associative Property</strong><span>: This property states that the way you group numbers when adding or multiplying does not change their sum or product. In addition: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLRLtNEHkja5%2BXbaQFY%2BWCwJIqYPUaSP0ISsKBmu0RYuhmkYhn1JWOxLxmGfPsh%2FdgDsAyGD5gAAAA%3D%3D" alt="open parentheses a plus b close parentheses plus c equals a plus open parentheses b plus c close parentheses" loading="lazy">. In multiplication: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLJ3BrIzQdy01LzklNTgIyi%2FHKwuiTs6jLtkiES%2BhCV%2Bgid%2BXa2uAzDYSncFmyG4bIW6Bc7ACBr8TT6AAAA" alt="a times open parentheses b times c close parentheses equals open parentheses a times b close parentheses times c" loading="lazy">.</span></span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"><span><strong>Commutative Property</strong>: This property states that the order in which you add or multiply numbers does not change their sum or product. In addition: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3304byMoHiyXBxWyxiCHUQfXqg%2By1AwBo%2BqdRfgAAAA%3D%3D" alt="a plus b equals b plus a" loading="lazy">. In multiplication: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLJ3BrIzQdLJMElbLGIoSmGmqIPcoEdAN1DMWWIAAAA" alt="a times b equals b times a" loading="lazy">.</span></span></p>
+<p><strong>Integer</strong>: A whole number that can be either positive, negative, or zero.</p>
+<p><strong>Number Line</strong><span>: A straight horizontal line on which every point represents a real number. The numbers increase from left to right, with zero (0) typically in the center, positive numbers to the right, and negative numbers to the left.</span></p>
+<p><strong>Opposite</strong>: The number that is the same distance from zero on the number line but in the opposite direction.</p>
+<p><strong>Whole Number</strong><span>: A number without fractions or decimals. Whole numbers include zero and all positive numbers. Examples are 0, 1, 2, 3, ...</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be exploring how to add and subtract integers. We will explore the rules of adding integers with the same and different signs and subtracting integers with the same and different signs. We will explore these concepts using integer chips and algebra tiles to understand the concept of a zero pair to develop the rules and understand what happens when we add or subtract integers. We will also explore these concepts using a number line to create a visual representation of what is happening.</p>
+<h4><br><strong>Adding Integers with Different Signs</strong></h4>
+<p>What does it mean to have different signs?</p>
+<p>Integers are a set of numbers representing positives and negatives. We have all the negative numbers like -1, -2, -3, -4, etc. and we have all the positive numbers like 1, 2, 3, 4, etc. To add two integers with different signs means that we would have a negative number and a positive number.</p>
+<p>For example; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84CyMoDi2nDxUwhYvogk%2B0AbhpBGmAAAAA%3D" alt="negative 8 plus 5" loading="lazy"></p>
+<p>Let's watch this video on adding integers with different signs.</p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M2 L1a P1.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M2 L1a P1.mp4" data-media-id="m-5yJSiWTXrrfjNEZ2KffAcP7GKRbGurmg" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M2-L1a-P1.mp4" data-media-id="m-5yJSiWTXrrfjNEZ2KffAcP7GKRbGurmg" data-media-type="video"></video></p>
+<p>In the video, we learned that adding integers with different signs is similar to subtracting the two numbers. The difference is that we keep the sign of the larger digit. To decide which digit is larger, we can look at which number we have more of; do we have more negatives or more positives when represented with the two-color counters?</p>
+<p>We can also look at the absolute value of the numbers.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI2QQQrCMBBFrxKycGcHkUKryZygPUStYys2k5AG4sLDmwZFKIJuPn%2F4f3jDKNOFUdzNxLOWYwjuABBjLOK%2BsH6AXV1X0KZKlraRqMyFuKezsI5Yy4cU%2FWRnWlzKvI1JLW4VJFWGsUqOMUmO4LWdS3pdMrPrehLTlenkqbtpyRSXScIPLmP55nwFlP8APndY3AzhuN6G5Vf4BAdCA4kyAQAA" alt="open vertical bar negative 8 close vertical bar equals 8
+open vertical bar 5 close vertical bar equals 5
+8 greater than 5" loading="lazy"></p>
+<p>Since the absolute value of -8 is greater than the absolute value of 4, we will keep the sign of -8.</p>
+<p>So, we subtract 8 - 5 to get 3 and we keep the sign of 8 which is negative.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84CyMoDi2nDxUzhYrZQMWQdxhBZfZC9dgDetRRVfgAAAA%3D%3D" alt="negative 8 plus 5 equals negative 3" loading="lazy"></p>
+<p><br>Let's look at one where the positive number is the larger digit.</p>
+<p>Add <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84CyMoDi2nDxQyNIYL6IKPtADkAAeZhAAAA" alt="negative 8 plus 13" loading="lazy">.</p>
+<p>We know that |-8| = 8 and |13| = 13 and 13 &gt; 8.</p>
+<p>We will subtract 8 from 13 to get 5 and keep the sign of 13 which is positive.</p>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84CyMoDi2nDxQyN4YK2cEFTiJg%2ByDo7ALGuE%2FB1AAAA" alt="negative 8 plus 13 equals 5" loading="lazy">.</p>
+<p>This can also be rewritten as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGxjb6QMomN99OG8jKB7N0oaw8Owu4rJpyhaOBNVQi0y4fyMoEs4qgLDQlKEZjGKgPcqsdAMm1dV%2ByAAAA" alt="13 plus negative 8 space o r space 13 minus 8" loading="lazy">. The commutative property can be used to rewrite addition problems.</p>
+<h4><strong>General rule:</strong></h4>
+<p><strong>Different Signs</strong><span>: When adding two integers with different signs, subtract the smaller absolute value from the larger absolute value and take the sign of the integer with the larger absolute value.</span></p>
+<h4><strong><br><br>Adding Integers with the Same Signs</strong></h4>
+<p>What does it mean to have the same signs?</p>
+<p>To add two integers with the same signs means that we would be adding two negative numbers or adding two positive numbers. Adding two positive numbers is the knowledge you already have from previous grades. So, we will focus on adding two negative numbers.</p>
+<p>For example; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84CyMoDi2lDxZBlTSCy%2BiA77ACjnoYAagAAAA%3D%3D" alt="negative 8 plus negative 4" loading="lazy"></p>
+<p>Let's watch this video on adding integers with the same signs.</p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M2 L1a P2.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M2 L1a P2.mp4" data-media-id="m-66ZSuv7rLKhJMC3o9p1LkaYBQQ8Dc5mr" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M2-L1a-P2.mp4" data-media-id="m-66ZSuv7rLKhJMC3o9p1LkaYBQQ8Dc5mr" data-media-type="video"></video></p>
+<p>In the video, we learned that adding integers with the same signs can be done by adding the digits and keeping the sign they both share. We already know how to add together two positive numbers. Adding together two negatives is similar except the answer would be negative instead of positive.</p>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84CyMoDi2lDxZBlTeCytlhkDY0g0vogJ9gBAAbZOueJAAAA" alt="negative 8 plus negative 4 equals negative 12" loading="lazy">.</p>
+<h4><strong>General rule:</strong></h4>
+<p><strong>Same Signs</strong><span>: When adding two integers with the same sign, add their absolute values and keep the common sign.</span></p>
+<h4><strong><br><br>Subtracting Integers with Different Signs</strong></h4>
+<p>What does it mean to have different signs?</p>
+<p>Integers are a set of numbers representing positives and negatives. We have all the negative numbers like -1, -2, -3, -4, etc. and we have all the positive numbers like 1, 2, 3, 4, etc. To subtract two integers with different signs means that we would have a negative number and a positive number. The problem could look like we are just subtracting.</p>
+<p>For example; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmNvpA0iY3304XyMoHi5lBxPRB5tkBAJwcfHxWAAAA" alt="4 minus 6" loading="lazy"></p>
+<p>Let's watch this video on subtracting integers with different signs.</p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M2 L1a P3.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M2 L1a P3.mp4" data-media-id="m-4LJiE2ZUhyMXMz4Kh8fXWtpKdShn7FXQ" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M2-L1a-P3.mp4" data-media-id="m-4LJiE2ZUhyMXMz4Kh8fXWtpKdShn7FXQ" data-media-type="video"></video></p>
+<p>When we subtract a number, we can think of it as adding the negative. So, when we look at the problem above we have a positive 4 and a negative 6. We can rewrite the problem as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmNvpA0iY3304byMoHs3ShrDw7M4isPshkOwCiah0xYAAAAA%3D%3D" alt="4 plus negative 6" loading="lazy"> and work it similar to the rules of adding integers with different signs.</p>
+<p>We can look at the absolute value of the numbers.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI2Q3QrCMAyFX6X0wjtXZDKctn0C9xBzRie2yWgL9cKHN5v4AyJ6c0hyDvlCtG9TLy7eYTSyT2lYK5VzLnJZUDiqRV2vVMORSZqttNofADvYCxoAjbxK0TmKMFbsoV1qxcpyj%2FGMrOGW3l0fh7YD4U4IuwDt2UiEPHZS%2FQAEytPK%2BXNl9QBO1hdu9Q%2F3dR7ZmUubTwT%2FwN4Av92hTzIBAAA%3D" alt="open vertical bar 4 close vertical bar equals 4
+open vertical bar negative 6 close vertical bar equals 6
+4 less than 6" loading="lazy"></p>
+<p>Since the absolute value of -6 is greater than the absolute value of 4, we will keep the sign of -6.</p>
+<p>So, we subtract 6-4 to get 2 and we keep the sign of 6 which is negative.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmNvpA0iY3304XyMoHi5nBxWyhYsiyRhBZfZBtdgCGF2pcdAAAAA%3D%3D" alt="4 minus 6 equals negative 2" loading="lazy"></p>
+<p><br>Let's look at one where the positive number is the larger digit.</p>
+<p>Add <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGpjb6QMomN99OF8jKBwuaQMT0QQbaAQDwnsCvVwAAAA%3D%3D" alt="15 minus 4" loading="lazy">.</p>
+<p>We know that |15| = 15 and |-4| = 4 and 15 &gt; 4.</p>
+<p>We will subtract 4 from 15 to get 11 and keep the sign of 15 which is positive.</p>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGpjb6QMomN99OF8jKBwuawMVs4WKGhhBBfZAtdgD6Dhs8bAAAAA%3D%3D" alt="15 minus 4 equals 11" loading="lazy">.</p>
+<p>This can also be rewritten as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGpjb6QMomN99OF8jKBwuawMXUlCscDayhEpl2%2BUBWJphVBGWhKUExUBsqiMVofZBb7QBTuLkBsgAAAA%3D%3D" alt="15 minus 4 space o r space 15 plus negative 4" loading="lazy">.</p>
+<h4><strong>General rule:</strong></h4>
+<p><strong>Different Signs</strong><span>: When subtracting two integers with different signs, subtract the smaller absolute value from the larger absolute value and take the sign of the integer with the larger absolute value.</span></p>
+<h4><strong><br><br>Subtracting Integers with the Same Signs</strong></h4>
+<p>What does it mean to have the same signs?</p>
+<p>To subtract two integers with the same signs means that we would be subtracting two negative numbers. There are two ways we can look at subtracting two numbers with the same sign and they work differently. Let's look at the first example.</p>
+<p>Example 1:</p>
+<p>Subtract <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84MyMpDEUtLzUtOTQEyivLL0RQbQRTrQ6T04Ur1QW6wAwCQudGzigAAAA%3D%3D" alt="negative 6 minus open parentheses negative 2 close parentheses" loading="lazy"></p>
+<p>Let's watch this video on subtracting integers with the same signs.</p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M2 L1a P4.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M2 L1a P4.mp4" data-media-id="m-54mTab1zmT99HJ8byDvSUTbxyNEgfx8K" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M2-L1a-P4.mp4" data-media-id="m-54mTab1zmT99HJ8byDvSUTbxyNEgfx8K" data-media-type="video"></video></p>
+<p style="padding-left: 40px;">We learned that when we are subtracting a negative, that means to do the opposite of the number. So subtracting a negative is adding a positive.</p>
+<p style="padding-left: 40px;">So, we can rewrite the problem as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84MyMpDEUtLzUtOTQEyivLL0RQbQRTrQ6T0EUrz7dSUKxwNrKEq8%2B1s4Sw0CWw2a2NaAHSrHQDNXEvR2gAAAA%3D%3D" alt="negative 6 minus open parentheses negative 2 close parentheses space equals space minus 6 plus 2" loading="lazy">.</p>
+<p style="padding-left: 40px;">Now, we follow the rules of adding integers with different signs. So, we will subtract 2 from 6 to get 4 and keep the sign of 6 which is negative.</p>
+<p style="padding-left: 40px;">So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z84MyMpDEUtLzUtOTQEyivLL0RQbQRTrQ6T0EUrz7WyhirCbrY1uBA4dJjALgG61AwD5lYe62gAAAA%3D%3D" alt="negative 6 minus open parentheses negative 2 close parentheses equals negative 6 plus 2 equals negative 4" loading="lazy">.</p>
+<p><br>Let's look at another example of subtracting two integers with the same sign.</p>
+<p>Example 2:</p>
+<p>Subtract <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QHMjMQxO0gIjpg4y2AwB5FHyqYQAAAA%3D%3D" alt="negative 17 minus 8" loading="lazy">.</p>
+<p style="padding-left: 40px;">We can rewrite this as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QHMjMAwtqQwWRpS0gsvogS%2BwAHAWIhGsAAAA%3D" alt="negative 17 plus negative 8" loading="lazy"> and follow the rules of adding two integers with the same sign.</p>
+<p style="padding-left: 40px;">We add the two digits 17 and 8 to get 25 and keep the common sign which is negative.</p>
+<p style="padding-left: 40px;">So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87QHMjMQxO0gIvZQsWQZY1MIdL6IJvtAFUHF0OAAAAA" alt="negative 17 minus 8 equals negative 25" loading="lazy">.</p>
+<p><br>Last, let's look at adding integers in a real-world example. We talked a little about how integers can be used in the context of shopping. Remember what you learned in previous lessons about when you owe money that represents a negative value and when you earn or have something that represents a positive value. We also talked about other contexts like above and below sea level.</p>
+<p>Words like decreasing and descending also represent a negative value. Whereas ascending or increasing represents a positive value.</p>
+<p>Example 1:</p>
+<p><span>A mountain climber ascends 300 meters and then descends 150 meters to set up camp. What is the elevation of the climber's camp?</span></p>
+<p style="padding-left: 40px;"><span>To solve this problem, we let 300 be a positive number since the climber ascended that many meters. Next, we let 150 be a negative number since he descended that number of meters to set up camp.</span></p>
+<p style="padding-left: 40px;"><span>This can be represented by the problem <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGBgY2%2BkDaJjffThvIygezdKGsPDtDU4S8mnKFo4E1VCrTLh%2FIygSziqAsNCWopmMxUx%2FkYjsAGCV17LgAAAA%3D" alt="300 plus negative 150 space o r space 300 minus 150" loading="lazy">.</span></p>
+<p style="padding-left: 40px;"><span>So the elevation at which the climber sets up camp is 150 meters. We represent it as a positive number since he is above sea level.</span></p>
+<p><span><br>Example 2:</span></p>
+<p><span>Sarah owes her friend $20 and her brother $15. How much total debt does Sarah have?</span></p>
+<p style="padding-left: 40px;"><span>To solve this problem both numbers will be represented as negatives since she owes that amount.&nbsp;</span></p>
+<p style="padding-left: 40px;"><span>The problem will be represented as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXa6NvpA0iY3z87IAMjMAwtqQwWRpQ1NIdL6IFvsAAuhmKZsAAAA" alt="negative 20 plus negative 15" loading="lazy"> which equals <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXYqNvpAEsTShbLy7IxNgcw8OyABVGgHAJq%2BmARXAAAA" alt="$ minus 35" loading="lazy">. She has a debt of $35.</span></p>
+<h4><br>Conclusion</h4>
+<p>When adding and subtracting integers, we need to pay attention to if the signs are the same or if they are different. When the signs are different, we end up subtracting the numbers and keeping the sign of the larger digit based on their absolute values. When the signs are the same, we generally end up adding the two numbers together and keeping the sign that is common. The only exception is when we are subtracting a negative which means to do the opposite. So, it becomes adding a positive and we follow the rule for different signs.</p>
+<p>It is important to understand adding and subtracting integers as we get ready to explore adding and subtracting rational numbers.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How do the rules for adding integers differ based on the signs of the numbers?</p>
+<p>2. Why is subtracting an integer the same as adding its opposite?</p>
+<p>3. How can a number line assist in visualizing integer addition and subtraction?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">2.01a &middot; Adding and Subtracting Integers</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

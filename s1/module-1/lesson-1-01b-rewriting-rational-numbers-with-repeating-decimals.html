@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.01b Rewriting Rational Numbers with Repeating Decimals</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Rational Numbers & Laws of Exponents</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.01b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Rational Numbers & Laws of Exponents</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.01b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Rewriting Rational Numbers with Repeating Decimals</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Decimal</strong><span>: A number expressed in the base-10 system, which represents fractions as points followed by digits showing tenths, hundredths, etc.</span></p>
+<p><span><strong>Equivalent Forms</strong>: Different representations of the same mathematical quantity.</span></p>
+<p><span><strong>Fraction</strong>: A numerical quantity that is not a whole number, represented by two integers, the numerator, and the denominator.</span></p>
+<p><strong>Fraction Greater than One: </strong>Also known as an improper fraction, is a fraction where the numerator (the top number) is greater than the denominator (the bottom number).</p>
+<p><span><strong>Integer</strong>: A whole number that can be positive, negative, or zero.</span></p>
+<p><span><strong>Mixed Number</strong>: A whole number and a proper fraction combined.</span></p>
+<p><span><strong>Percentage</strong>: A ratio expressed as a fraction of 100.</span></p>
+<p><span><strong>Rational Number</strong>: A number that can be expressed as the quotient or fraction <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq0y7RRh9IglhJEJY%2BVE4fZKgdADhBWX9bAAAA" alt="a over b" loading="lazy"> </span><span>of two integers, where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> </span><span>is the numerator and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpAEkgAxewAyB3Ai0IAAAA%3D" alt="b" loading="lazy"> </span><span>is the non-zero denominator.</span></p>
+<p><span><strong>Repeating Decimal</strong>: A decimal that has digits that repeat forever.</span></p>
+<p><span><strong>Significant Digits</strong>: Significant digits (or significant figures) are the digits in a number that contributes to its precision. This includes all non-zero numbers, any zeros between significant digits, and any trailing zeros in the decimal portion. For example, in the number 123.45, all five digits are significant.</span></p>
+<p><strong>Whole Number</strong><span>: A number without fractions; an integer that is zero or positive.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>In today's lesson, we will be exploring what a repeating decimal is and how to write fractions that generate a repeating decimal in decimal form and percent form as well as how to write repeating decimals in fraction form and percent form. In the previous assignment, we reviewed how to write terminating decimals as fractions and percents as well as how to write fractions as decimals and percents. Much of that knowledge will be useful in this lesson. Where the lesson will vary is writing a repeating decimal as a fraction.</span></p>
+<p><br>Numbers can be expressed in various ways, including fractions, decimals, and percentages. In this lesson, we'll explore how to rewrite these forms, focusing on repeating decimals.</p>
+<h4>Converting Fractions into Decimals</h4>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M01 L1b P1.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M01 L1b P1.mp4" data-media-id="m-35CrdKqNSLPqQ2WVxEvb452humcXwhP1" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M01-L1b-P1.mp4" data-media-id="m-35CrdKqNSLPqQ2WVxEvb452humcXwhP1" data-media-type="video"></video></p>
+<h4><span style="text-decoration: underline;"><br>Rewriting a Fraction as a Repeating Decimal</span></h4>
+<p>A <strong>repeating decimal</strong> is a decimal that has a digit or group of digits that repeat indefinitely. Here's how to rewrite a fraction as a repeating decimal:</p>
+<ol>
+<li><strong>Divide the Numerator by the Denominator</strong>: Use long division or a calculator to divide the numerator by the denominator.</li>
+<li><strong>Identify the Repeating Part</strong>: Look for a pattern that repeats in the decimal.</li>
+<li><strong>Write Down the Decimal</strong>: Use a bar (vinculum) over the repeating part.</li>
+</ol>
+<p><br>Let's look at a couple of examples.</p>
+<p>Example 1: Rewrite the fraction <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87IRh9IgljGEJY%2BVE4fZKgdAKBB66lbAAAA" alt="2 over 3" loading="lazy"> as a decimal and a percentage.</p>
+<ul>
+<li>First, divide 2 by 3: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3305NucLN3BrIzQdLGMMlbOFiBnAxPbiYGRhgSGBh6YPcZwcAP3%2FgNqYAAAA%3D" alt="2 divided by 3 equals 0.666666..." loading="lazy"></li>
+<li>The repeating part is 6. For purposes of writing as a percent later, we will use 3 significant digits in our answer and add the bar over the whole repeating part: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYGNvpA0iY3304PyMoHscpSi8BSZmZmcEk15QpHN2uICn2oEn2QfXYA4wOqAHYAAAA%3D" alt="0.666 with bar on top" loading="lazy"></li>
+<li>Next, we will multiply by 100 for percentage and only use the bar above the decimal part: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYGNvpA0iY3304PyMoHscpSi8BSZmZmcEk15QpHN2uICn2YErCwkzlUGKjS0ABhnC1cFMkYTDsI2aAKEwG62Q4A7JsWpeIAAAA%3D" alt="0.666 with bar on top times 100 equals 66.6 with bar on top percent sign" loading="lazy">
+<ul>
+<li>Since 0.6 repeating is the fraction <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87IRh9IgljGEJY%2BVE4fZKgdAKBB66lbAAAA" alt="2 over 3" loading="lazy">, the percent could also be written as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZmZjb6QMomN60oMRksYgQVyLMzhrD0YXL5dqpATj5IBGiCHQD%2FXsuMcAAAAA%3D%3D" alt="66 2 over 3 percent sign" loading="lazy">.</li>
+</ul>
+</li>
+</ul>
+<p><br>Example 2: Rewrite the fraction <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87IRh9IgljmEJY%2BVE4fZKgdABtFErtbAAAA" alt="2 over 7" loading="lazy"> as a decimal and a percentage.</p>
+<ul>
+<li>First, divide 2 by 7: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3305NucLN3BrIzQdLmMMlbOFiBnAxPbiYkYWpuaEJiMSQxMLSB7nRDgAJusGbqgAAAA%3D%3D" alt="2 divided by 7 equals 0.2857142857..." loading="lazy"></li>
+<li>After 4, I see that the digits start to repeat. So, 285714 is the repeating part where I will use the bar: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYGNvpA0iY3304PyMoHixlZmJobmoBIDEnsLDXlCkcDazjXFrsENsvyy1KLkOyEy4M0ukE16kNV6YP8ZwcA%2BfUApOYAAAA%3D" alt="0.2857142857... space equals space 0.285714 with bar on top" loading="lazy"></li>
+<li>Next, we can multiply by 100 to get the percent: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYGNvpA0iY3304PyMoHscpSi8BSRham5oYmcHk15QpHN2uIIn2YKrCwkzlUGKjS0MAARYcBTCrfzhbOQpEAWYTbESAnIMljc4Q%2ByN92AOEcCKD%2BAAAA" alt="0.285714 with bar on top times 100 space equals space 28.571428 with bar on top" loading="lazy">
+<ul>
+<li>Notice that we added the next two numbers in the sequence to the end of the decimal after multiplying by 100 and the first two numbers moved to the left of the decimal point. This allows the percent to have a full sequence of the repeating portion under the bar.</li>
+</ul>
+</li>
+</ul>
+<h4><br>Converting Decimals into Fractions</h4>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M01 L1b P2.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M01 L1b P2.mp4" data-media-id="m-69QHKBSk9Srg853kopX18eFYV2jd7PFs" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M01-L1b-P2.mp4" data-media-id="m-69QHKBSk9Srg853kopX18eFYV2jd7PFs" data-media-type="video"></video></p>
+<h4><span style="text-decoration: underline;">Rewriting a Repeating Decimal as a Fraction</span></h4>
+<p>To rewrite a repeating decimal as a fraction:</p>
+<ol>
+<li><strong>Let <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy"> be the Decimal</strong>: Write the repeating decimal as a variable, <strong><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy">.</strong></li>
+<li><strong>Multiply by a Power of 10</strong>: Multiply both sides by 10 raised to the number of repeating digits.</li>
+<li><strong>Subtract the Original Equation</strong>: This will give you a simple equation.</li>
+<li><strong>Solve for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy"></strong>: Divide both sides by the coefficient of x to find the fraction.</li>
+<li>If there is a decimal in the numerator, multiply the numerator and denominator by 10 to get rid of the decimal.</li>
+<li>Reduce fractions if necessary.</li>
+</ol>
+<p><br>Now lets look at some examples.</p>
+<p><br>Example 1: Rewrite the decimal <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYGNvpA0iY3304PyMoHscpSi8BSJnApNeUKRzdriLw%2BTAFY2MjIxAIqgdUwoClAgGkHJksf5Ho7AA5SQL7EAAAA" alt="0.4 with bar on top almost equal to 0.4444..." loading="lazy"> as a percentage and a fraction.</p>
+<ul>
+<li>First, lets write the decimal as a percentage since it is in decimal form. Multiply the decimal by 100: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYGNvpA0iY3304PyMoHscpSi8BSJiYmcEk15QpHN2uICn2YErCwkzlUGKjS0ABhnC1cFMkYTDvw2qAP8pEdALYpRWbYAAAA" alt="0.444 with bar on top times 100 equals 44.4 with bar on top" loading="lazy"></li>
+<li>Next, we will follow the steps above to write it as a fraction.</li>
+</ul>
+<p><img style="float: left;" src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M01L01bIMGSingleRepeat.jpg" alt="MAT07M01L01bIMGSingleRepeat.jpg" width="278" height="289" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/186442" data-api-returntype="File" loading="lazy">We begin with creating the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsvLsDICsPLCYHlzMxARDEAtLH%2BQEOwCjoNx%2BiQAAAA%3D%3D" alt="x equals 0.44..." loading="lazy"></p>
+<p>Multiply both sides of the equation by 10 to create the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN9OuAsjKBLLy7WyBrHywtAlUNt9OD48YFpY%2ByDF2AKERneiTAAAA" alt="10 x equals 4.4..." loading="lazy"></p>
+<p>Subtract the first equation from the second equation:</p>
+<p>10x - x = 9x</p>
+<p>0.4... - 4.4... = 4</p>
+<p>So, now we have the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaWNvpA0iY3064CyMoEsvLtbIGsfLCsCURWH2SyHQDv1baLYAAAAA%3D%3D" alt="9 x equals 4" loading="lazy">.</p>
+<p>Divide both sides by 9.</p>
+<p>We find that the fraction is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87ERh9IgliWEJY%2BVE4fZKgdAE07jU5bAAAA" alt="4 over 9" loading="lazy">.</p>
+<p>So, the decimal <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYGNvpA0iY3304PyMoHscpSi8BSJnApNeUKRzdriLw%2BTAFY2MjIxAIqgdUwoClAgGkHJksf5Ho7AA5SQL7EAAAA" alt="0.4 with bar on top almost equal to 0.4444..." loading="lazy"> as a percentage is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmJjb6QMomN99OD8jKB7HKUosgcnApNeUKRzdriLw%2BTEG%2BnSpMBGigHQA7dDpGfwAAAA%3D%3D" alt="44.4 with bar on top percent sign" loading="lazy"> and as a fraction is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87ERh9IgliWEJY%2BVE4fZKgdAE07jU5bAAAA" alt="4 over 9" loading="lazy">.</p>
+<p><br>Example 2: Rewrite the decimal <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3304PyMoHi1nAxMpSi8ACxnBFasoVjm7WEJX6MAVgYSMjEwtruBFYjTU2xhCFs%2FRBjrcDACfX3pzDAAAA" alt="2.8 3 with bar on top almost equal to 2.833.." loading="lazy"> as a percentage and a fraction.</p>
+<ul>
+<li>First, lets write the decimal as a percentage by multiplying by 100: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3304PyMoHi1nAxMpSi8ACxsZwVWrKFY5u1hCl%2BjAVYGEnc2u4CYYGBnAdtnBRIwtjDNsQdhCyQhUmAnS9HQA5sEzU7AAAAA%3D%3D" alt="2.8 33 with bar on top times 100 equals 283.3 with bar on top percent sign" loading="lazy"></li>
+<li>Next, we will follow the steps to convert the decimal to a fraction.</li>
+</ul>
+<p><img src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07M01L01bIMGImproperRepeat.jpg" alt="MAT07M01L01bIMGImproperRepeat.jpg" width="285" height="329" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/898/files/186662" data-api-returntype="File" loading="lazy"></p>
+<h4><br>Conclusion</h4>
+<p>Converting numbers between the different forms is an important skill when working with real-world problems that present numbers in different forms that require some type of comparison. If a sale states that something is 35% off or the sale price is 3/4 the original price, if you understand these numbers in forms that are relatable, then you can comprehend which might be the better deal. Numbers are not always presented or written in the same form and may seem unrelated until they are converted to the same form to be able to understand how they are related.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is a rational number, and how can it be represented?</p>
+<p>2. What are some real-world examples of rational numbers?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How can rational numbers be represented as fractions, mixed numbers, repeating decimals, or percentages?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. What are the methods for converting between these different forms?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">5. How can rewriting rational numbers in different forms be applied to solve mathematical problems?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">6. What are some real-world applications of rewriting rational numbers in various forms?</span></p>
+<p>7. How do repeating decimals represent rational numbers?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.01b &middot; Rewriting Rational Numbers with Repeating Decimals</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

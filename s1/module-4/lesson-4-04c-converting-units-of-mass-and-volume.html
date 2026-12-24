@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.04c Converting Units of Mass and Volume</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Percentages & Proportional Reasoning</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.04c</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Percentages & Proportional Reasoning</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.04c</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Converting Units of Mass and Volume</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Area</strong>: the amount of space inside a two-dimensional shape, measured in square units.</p>
+<p><strong>Capacity</strong>: the maximum amount that something can hold, often used for measuring volume in liters, gallons, etc.</p>
+<p><strong>Conversion Factor</strong>: a number used to change one set of units to another by multiplying or dividing.</p>
+<p><strong>Currency</strong>: the system of money in use in a particular country.</p>
+<p><strong>Customary Units</strong>: the measurement system commonly used in the United States, including inches, feet, pounds, and gallons.</p>
+<p><strong>Exchange Rate</strong>: the value of one currency in relation to another, used when converting money from one currency to another.</p>
+<p><strong>Metric Units</strong>: the measurement system used in most countries, based on powers of ten, including meters, liters, and grams.</p>
+<p><strong>Units of Length</strong>: measurements used to determine distance or size, such as inches, feet, yards, meters, and kilometers.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore how to convert units of mass, area, and volume across different measurement systems. These conversions are useful when working with science experiments, cooking, or interpreting measurements in different countries. By the end of this lesson, you will understand how to convert units of mass, area, and volume between the customary system (used primarily in the United States) and the metric system (used in most other countries), and you will be able to apply these conversions to real-world situations.</p>
+<h4><strong><br><span style="color: #843fa1;">Mass, Area, and Volume: What Do They Measure?</span></strong></h4>
+<ul>
+<li><strong>Mass</strong> refers to the amount of matter in an object, commonly measured in units like grams (g) or kilograms (kg) in the metric system, and ounces (oz) or pounds (lbs) in the customary system.</li>
+<li><strong>Area</strong> measures the amount of surface space an object covers, with units such as square meters (m²) in the metric system and square feet (ft²) or square inches (in²) in the customary system.</li>
+<li><strong>Volume</strong> measures how much space an object or substance occupies, often measured in liters (L) or cubic meters (m³) in the metric system, and gallons (gal) or cubic feet (ft³) in the customary system.</li>
+</ul>
+<h4><strong><br><span style="color: #236fa1;">Conversion Factors for Mass, Area, and Volume</span></strong></h4>
+<p>Here are some common conversions between the customary and metric systems:</p>
+<ul>
+<li><strong>Mass</strong>:
+<ul>
+<li>1 pound (lb) ≈ 0.4536 kilograms (kg);</li>
+<li>1 ounce (oz) ≈ 28.35 grams (g)</li>
+</ul>
+</li>
+<li><strong>Area</strong>:
+<ul>
+<li>1 square foot (ft²) ≈ 0.0929 square meters (m²);</li>
+<li>1 square inch (in²) ≈ 6.4516 square centimeters (cm²)</li>
+</ul>
+</li>
+<li><strong>Volume</strong>:
+<ul>
+<li>1 gallon (gal) ≈ 3.785 liters (L);</li>
+<li>1 cubic foot (ft³) ≈ 0.0283 cubic meters (m³)</li>
+</ul>
+</li>
+</ul>
+<p>For a full list, use this document - <a id="209424" class="instructure_file_link instructure_scribd_file inline_disabled" title="Link" href="https://optimaondemand.github.io/mj-grade-7-mathematics/media/Grade-7-FAST---BEST-Math-Reference-Sheet.pdf" target="_blank" data-canvas-previewable="true">Grade 7 FAST - BEST Math Reference Sheet.pdf</a></p>
+<p><img src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/image-5.png" alt="image.png" loading="lazy"></p>
+<p>&nbsp;</p>
+<h4><span style="color: #843fa1;"><strong>Steps for Converting Units</strong></span></h4>
+<ol>
+<li>Identify the units you are converting from and to.</li>
+<li>Use the appropriate conversion factor.</li>
+<li>Multiply (or divide) to convert to the desired units.</li>
+</ol>
+<h4><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p><strong>Converting Mass</strong> Convert 10 pounds (lbs) to kilograms (kg).</p>
+<ul>
+<li>We will use the conversion rate of 1 pound = 0.454 kilograms</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGBjb6QMomN99OTbnC0cAayM0HcjPtcoCsTDArCc4qhrLQFIO5LuYoXIRsnh3CDj24mImpCS6bs%2BH2peOyzxaXVSZYrCLBJn1QGNoBANDKeCdKAQAA" alt="10 space l b s space cross times space 0.454 space k g space equals space 4.54 space k g" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><br>Example 2</span></h4>
+<p><strong>Converting Volume</strong> Convert 5 gallons (gal) to liters (L).</p>
+<ul>
+<li>We will use the conversion rate of 1 gallon = 3.785 liters</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3305NucLRwBrIzQdyM%2B3SgaxMMCsRzsqBstAUg7ku5ihchGyenTHcDj24mLkFTpt9cNlii8sCQwssNlgaEbJBHxRgdgDkXtlBNwEAAA%3D%3D" alt="5 space g a l space cross times space 3.785 space L space equals space 18.925 space L" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><br>Example 3</span></h4>
+<p><strong>Converting Area</strong> Convert 20 square meters (m²) to square feet (ft²).</p>
+<ul>
+<li>When we convert area, we can use the original conversion rate, but we need to square the rate to account for the fact area is squared units.</li>
+<li>So, we use <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJVR0Q6CMAz8FYOJjyuMGEFGE9%2FlI4yCkLiNwMz4fCsgxIRhfNill7V3603Iiyk3nXyoNvVKY%2BojgLWW2ZDp5g5BHEeQUUsP2dlDIdtnTVjk6prfqGi0JVQYCCAUUuNu2538hKgmWqGkqkKCvhPmSYV8mIFRU2M6Tjk8wsmDjY2kEbmMi8GYjvnjCV8iS5QHMV%2B7n6kzlMFrimYtCdLwF7Y%2B7H%2Bu%2FTExDhN4fz2%2BAIRyltsBAgAA" alt="open parentheses 1 space m close parentheses squared equals open parentheses 3.28 space f t close parentheses squared space space rightwards arrow space space 1 space m squared equals 10.758 space f t squared" loading="lazy"></li>
+<li>To convert, we will do <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGBjb6QMomN99OTbnC0cAayM0HcotLC4Bkpl0ukJ8JUQlRqA%2BVAqt3MYepz7MzRJikBxc0N7XAbn6mXRrUZJhNJXhtQujMt7OFs1AkgBoNTbG4wdCcUifog0LWDgCpVmuzYAEAAA%3D%3D" alt="20 space m squared cross times 10.758 space f t squared space equals space 215.17 space f t squared" loading="lazy">.</li>
+<li>The answer is 215.17 square feet or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGhqY2%2BkDaJjffTg%2FIygeLGprDBdWUKxwNrKEymXZpQFYmkFVcWgDml0D5QJMgWvQhUvogx9gBAEedWBmTAAAA" alt="215.17 space f t squared" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><br>Real-World Example Problem: Converting Volume</span></h4>
+<p>You are planning to fill a pool in your backyard with water, and the pool has a volume of 15 cubic meters (m³). However, your water supplier charges by the gallon, so you need to convert the volume to gallons. Using the conversion factor 1 cubic meter = 264.17 gallons, how many gallons of water are needed to fill the pool?</p>
+<p>Solution: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAH1R0Q6CMAz8FYOJT4Y6EBAdTUx8lI%2FgCZawjcjM%2BHwnLjXq8KW9ay%2B5S8tlY7rVJHs1VlFnzHAEsNbGNo31rQVWlgeonWQu9TVCLhWyjINrXGrcrKfz7uSodnS8D64KlI6LWZm%2BhOBXX%2FqZXooP%2Bt4qTPI9GcU0ZUXYXWDrfQU2hPoA0oQUodGjn4jVUrqUYmxpVuZJIHG2cK%2B%2FieH5GXwAYU9HA6ABAAA%3D" alt="15 space m cubed space cross times space 264.17 space g a l l o n s space equals space 3 comma 962.55 space g a l" loading="lazy"></p>
+<p>So, it will take approximately 3,962.55 gallons of water to fill the pool.</p>
+<h4><strong><br>Conclusion</strong></h4>
+<p>Converting units of mass, area, and volume between the customary and metric systems is a useful skill for solving everyday problems, whether you're measuring ingredients for a recipe, calculating the area of a room, or determining how much water is needed to fill a pool. By understanding how to use the proper conversion factors and applying these to real-world problems, you will be able to work with measurements more confidently in both systems. Keep practicing, and soon you’ll be able to convert between units with ease!</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. Why is it important to be able to convert between different units of length or measures?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How do different cultures and regions use different units of length or meaures, and why?</span></p>
+<p>3. What are the potential real-world consequences of incorrect unit conversions?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.04c &middot; Converting Units of Mass and Volume</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

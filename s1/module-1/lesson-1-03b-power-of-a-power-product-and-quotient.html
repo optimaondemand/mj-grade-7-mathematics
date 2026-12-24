@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.03b Power of a Power, Product, and Quotient</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Rational Numbers & Laws of Exponents</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.03b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Rational Numbers & Laws of Exponents</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.03b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Power of a Power, Product, and Quotient</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Base</strong>: The main number in an expression with an exponent, which is multiplied by itself as many times as the value of the exponent. In the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWCYQlj5ESh9kpB0ATZdyqlkAAAA%3D" alt="3 to the power of 4" loading="lazy">, 3 is the base.</p>
+<p><strong>Distributive Property</strong><span>: A mathematical principle that states that when you multiply a number by the sum (or difference) of two other numbers, it's the same as multiplying the number by each of the two numbers separately and then adding (or subtracting) the results. </span></p>
+<p><strong>Equivalent Expression</strong>: Two or more expressions that have the same value, even though they may look different. For example, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3304byMoHixlDxPRB5tkBAN%2B%2FtjpWAAAA" alt="2 plus 3" loading="lazy"> and 5 are equivalent expressions.</p>
+<p><strong>Evaluate</strong>: To find the value of a mathematical expression. When you evaluate 4+6, you get 10.</p>
+<p><strong>Exponent</strong>: A small number written above and to the right of a base number, indicating how many times the base is multiplied by itself. In the expression <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWCYQlj5ESh9kpB0ATZdyqlkAAAA%3D" alt="3 to the power of 4" loading="lazy">, 4 is the exponent.</p>
+<p><strong>Identity Exponent</strong><span>: Any number raised to the power of 1 remains unchanged. This is because multiplying a number by itself once doesn't change its value.</span></p>
+<p><strong>Integer</strong>: A whole number that can be positive, negative, or zero. Examples include -3, -2, -1, 0, 1, 2, 3, ...</p>
+<p><strong>Laws of Exponents</strong>: Rules that describe the behavior of exponents when they are multiplied, divided, or raised to another power. For example, when multiplying like bases, you add the exponents.</p>
+<p><strong>Numerical Expression</strong>: A mathematical phrase that uses numbers and operation symbols (like +, -, ×, ÷) and/or exponents but doesn't have an equal sign. An example is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWEYQlj5UKt9OTbnCydwaKJAPljeFyQPNsAMAxutJf3IAAAA%3D" alt="3 squared times 5" loading="lazy">.</p>
+<p><strong>Power of a Power</strong>: When an exponent is raised to another exponent, you multiply the exponents together.</p>
+<p><strong>Power of a Product</strong>: When a product is raised to an exponent, each factor in the base is raised to that exponent.</p>
+<p><strong>Power of a Quotient</strong>: When a quotient (or fraction) is raised to an exponent, both the numerator and the denominator are raised to that exponent.</p>
+<p><strong>Product of a Power</strong>: A law of exponents that states when you multiply two numbers with the same base and different exponents, you add the exponents.</p>
+<p><strong>Quotient of a Power</strong>: A law of exponents that states when you divide two numbers with the same base and different exponents, you subtract the exponents.</p>
+<p><strong>Rational Numbers</strong>: Numbers that can be expressed as a fraction where the numerator is an integer and the denominator is a non-zero integer. This includes whole numbers, integers, and fractions.</p>
+<p><strong>Whole Numbers</strong>: Numbers without fractions or decimals. They include zero and all positive numbers. Examples are 0, 1, 2, 3, ...</p>
+<p><strong>Zero Exponent</strong><span>: Any non-zero number raised to the power of 0 is always 1.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will continue exploring the Laws of Exponents and how to use them to generate equivalent expressions and evaluate expressions. We will begin with exploring the next three laws, the Power of a Power, Power of a Product, and Power of a Quotient properties, and use them to generate equivalent expressions and evaluate expressions.</p>
+<p><br>The Laws of Exponents can help simplify complex expressions to make them easier to evaluate and understand.</p>
+<h4 style="text-align: left;"><strong>Laws of Exponents:</strong></h4>
+<table style="border-collapse: collapse; width: 72.8347%; height: 862px;" border="1">
+<tbody>
+<tr style="height: 29px;">
+<td style="width: 25.4045%; text-align: center; vertical-align: middle; height: 45px;"><strong>Product of a Power</strong></td>
+<td style="width: 24.6956%; text-align: center; vertical-align: middle; height: 45px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLTLtFGH0iCWLkQlj5UKt9OTbnCydwaKJCPVX0eunpbHEqL8suRLQCq0YaqRDIErAhqlj7IO3YAJ5SyKtUAAAA%3D" alt="a to the power of m times a to the power of n equals a to the power of m plus n end exponent" loading="lazy"></td>
+<td style="width: 49.8347%; text-align: center; vertical-align: middle; height: 45px;">Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWEYQlj5UKt9OTbnCydwaKJCPVb0punpbHEqL8suRLQCq0YaqRDIErIiwWXl25ijW6oN8bgcAVSP8SgABAAA%3D" alt="3 squared times 3 to the power of 5 equals 3 to the power of 2 plus 5 end exponent equals 3 to the power of 7" loading="lazy"></td>
+</tr>
+<tr style="height: 71px;">
+<td style="vertical-align: middle; width: 99.9348%; text-align: left; height: 71px;" colspan="3">The product of power property states that when you multiply two exponential expressions with the same base, you can add their exponents. In the example above, since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWEYQlj5UKt9OTbnC0cAaKJAP5GbaJQJZmWBWHpyVAmWhKcY03BTFcH2Qe%2B0A6BtJTrYAAAA%3D" alt="3 squared space a n d space 3 to the power of 5" loading="lazy"> have the same base of 3, then the property states that we can add their exponents 2 and 5 creating an exponent of 7. So an equivalent expression of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWEYQlj5UKt9OTbnCydwaKJCPVb0pinp9kBPsACWxwraJAAAA" alt="3 squared times 3 to the power of 5" loading="lazy"> is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWOYQlj5ESh9kpB0Ah9rbBVkAAAA%3D" alt="3 to the power of 7" loading="lazy">. We can also reverse the operation, breaking up <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWOYQlj5ESh9kpB0Ah9rbBVkAAAA%3D" alt="3 to the power of 7" loading="lazy"> into <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzthGH0iCWEYQlj5UKt9OTbnCydwaKJCPVb0pinp9kBPsACWxwraJAAAA" alt="3 squared times 3 to the power of 5" loading="lazy"> using the same law.</td>
+</tr>
+<tr style="height: 47px;">
+<td style="width: 25.4045%; text-align: center; vertical-align: middle; height: 63px;"><strong>Quotient of a Power</strong></td>
+<td style="width: 24.6956%; text-align: center; vertical-align: middle; height: 63px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCquLQASGbaJdroA0kQKxfC0odKYSrIQ1GgDzMp384WyMnHoqUovxzZZKAaXahKJMPAiuBmAp1pBwAyhYTX1QAAAA%3D%3D" alt="a to the power of m over a to the power of n equals a to the power of m minus n end exponent" loading="lazy"></td>
+<td style="width: 49.8347%; text-align: center; vertical-align: middle; height: 63px;">Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCquLQASObZmdnoA0kQy9AAwtSHymGqMENRoA8zKt%2FOFsjJx6KlKL8cxWigIl2oUiTTwKpgtuI2LM%2FOBM1%2BoJ%2FsADTXhrsCAQAA" alt="6 to the power of 10 over 6 to the power of 6 equals 6 to the power of 10 minus 6 end exponent equals 6 to the power of 4" loading="lazy"></td>
+</tr>
+<tr style="height: 135px;">
+<td style="vertical-align: middle; width: 99.9348%; text-align: left; height: 102px;" colspan="3">The quotient of power property states that when you divide two exponential expressions with the same base, you can subtract their exponents. In the example above, since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzsxGH0iCWIYGEKY%2BVC7fTk25wtHAGiiQD%2BRm2iUCWZlgVh6clQJloSnGNN0MxXB9kIPtAOkz8QC3AAAA" alt="6 to the power of 10 space a n d space 6 to the power of 6" loading="lazy"> have the same base of 6, then the property states that we can subtract their exponents 10 and 6 creating an exponent of 4. So, an equivalent expression of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCquLQASObZmdnoA0kQy9AAwtSHymGqMENRoA81Sh%2FkBjsAjdbr9ooAAAA%3D" alt="6 to the power of 10 over 6 to the power of 6" loading="lazy"> is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPzsxGH0iCWCYQlj5ESh9kpB0AZfiRZ1kAAAA%3D" alt="6 to the power of 4" loading="lazy">.</td>
+</tr>
+<tr style="height: 38px;">
+<td style="width: 25.4045%; text-align: center; vertical-align: middle; height: 48px;"><strong>Power of a Power</strong></td>
+<td style="width: 24.6956%; text-align: center; vertical-align: middle; height: 48px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXOzbRLtNEHkiBWLoSlD5HSRyjNtMtDkcrNt7MFsvOxmFKUX45sFlCNmnKFk7k1VDmSSWCVcLuArrQDABdq2bbUAAAA" alt="open parentheses a to the power of m close parentheses to the power of n equals a to the power of m times n end exponent" loading="lazy"></td>
+<td style="width: 49.8347%; text-align: center; vertical-align: middle; height: 48px;">Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXOzbMzt9EHkiCWCYSlD5HSRyjNszNGkcrNt7MFsvOxmFKUX45sFlCNmnKFk7k1VDmSSWCVhA3MszM0QnMX0Ed2AFeNawIAAQAA" alt="open parentheses 7 to the power of 4 close parentheses cubed equals 7 to the power of 4 times 3 end exponent equals 7 to the power of 12" loading="lazy"></td>
+</tr>
+<tr style="height: 29px;">
+<td style="vertical-align: middle; width: 99.9348%; text-align: left; height: 29px;" colspan="3">The power of a power property states that when a power is raised to another power, we can simplify the expression by multiplying the exponents. In the example above, the power 4 is being raised to the power of 3 allowing us to multiply 4 times 3 creating an exponent of 12. So, an equivalent expression of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXOzbMzt9EHkiCWCYSlD5HSRyjNszNGkwIaagcAKxdduoMAAAA%3D" alt="open parentheses 7 to the power of 4 close parentheses cubed" loading="lazy"> is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPztxGH0iCWIZGEKY%2BRE4fZKYdAK9MZr9aAAAA" alt="7 to the power of 12" loading="lazy">.</td>
+</tr>
+<tr style="height: 10px;">
+<td style="width: 25.4045%; text-align: center; vertical-align: middle; height: 17px;"><strong>Power of a Product</strong></td>
+<td style="width: 24.6956%; vertical-align: middle; text-align: center; height: 17px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5KZdok2%2BkDSJjffTk25wsncGsjNB0skQST0ISr1EToz7XJhUhAz8%2B1sobogfIShWJSi2IKpPg9FvT7Im3YA02gFLe0AAAA%3D" alt="open parentheses a times b close parentheses to the power of m equals a to the power of m times a to the power of n" loading="lazy"></td>
+<td style="width: 49.8347%; vertical-align: middle; text-align: center; height: 17px;">
+<p>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5dmY2%2BkDSJjffTk25wsncGsjNB0tYQiT0ISr1ETrz7MxhUhAz8%2B1sobogfIShWJSi2AJTb4lDvT7Im3YAe26IXO0AAAA%3D" alt="open parentheses 6 times 9 close parentheses to the power of 7 equals 6 to the power of 7 times 9 to the power of 7" loading="lazy"></p>
+</td>
+</tr>
+<tr style="height: 10px;">
+<td style="text-align: center; vertical-align: middle; width: 99.9348%; height: 10px;" colspan="3">
+<p style="text-align: left;">The power of a product property states that when a product of two or more exponential expressions is raised to a power, the power can be distributed to each factor in the product, and each factor can be raised to that power separately. In the example above, the product of 6 and 9 is being raised to the power of 7, which allows us to distribute the power of 7 to both 6 and 9. If there was a power already on 6, 9, or both, then we would also use the power of a power property when we distributed the power. For example, is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovhwvm2Zna6ANJEMsYwtKHSuXbqSlXOJlbAwXykdSbwNUboajXh5irj7AHi4m2aIYhLLck0XIzNMuBnrUDAC%2FqVqEbAQAA" alt="open parentheses 5 cubed times 4 squared close parentheses cubed equals 5 to the power of 9 times 4 to the power of 6" loading="lazy">. See below for more on combining laws of exponents.</p>
+</td>
+</tr>
+<tr style="height: 53px;">
+<td style="width: 25.4045%; text-align: center; vertical-align: middle; height: 53px;"><strong>Power of a Quotient</strong></td>
+<td style="width: 24.6956%; vertical-align: middle; text-align: center; height: 53px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMBlKZdok2%2BkASxEqCsPShcvoIxZl2uTA5iDH5drZAdj7CHIgwsmloOmAKknAoQNgKdLEdAErn9azgAAAA" alt="open parentheses a over b close parentheses to the power of m equals a to the power of m over b to the power of m" loading="lazy"></td>
+<td style="width: 49.8347%; vertical-align: middle; text-align: center; height: 53px;">
+<p>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMBlJ5duY2%2BkASxDKFsPShcvoIxXl2hoYwSYg5%2BXa2QHY%2BwiCIMLJx6FpgKkxxqUBYDHS0HQACiLTn4wAAAA%3D%3D" alt="open parentheses 7 over 5 close parentheses to the power of 11 equals 7 to the power of 11 over 5 to the power of 11" loading="lazy"></p>
+</td>
+</tr>
+<tr style="height: 118px;">
+<td style="vertical-align: middle; width: 99.9348%; text-align: left; height: 118px;" colspan="3">The power of a quotient property states that when a quotient of two expressions is raised to a power, we can simplify the expression by raising both the numerator and denominator to the power separately. In the example above, the quotient of 7 and 5 is raised to the power of 11. Thus allowing us to raise both the numerator of 7 and the denominator of 5 to the power of 11.</td>
+</tr>
+<tr style="height: 53px;">
+<td style="width: 25.4045%; text-align: center; vertical-align: middle; height: 53px;"><strong>Identity Exponent</strong></td>
+<td style="width: 24.6956%; vertical-align: middle; text-align: center; height: 53px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLTLtFGH0ja5ObZGQJZeXZAAiKVb2cLZOcjK9IHWWMHALKk4DdtAAAA" alt="a to the power of 1 equals a" loading="lazy"></td>
+<td style="width: 49.8347%; vertical-align: middle; text-align: center; height: 53px;">
+<p>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPztRGH0iCWIYQlj5UKt%2FOFsjOR1akD7LGDgByu2CIbQAAAA%3D%3D" alt="5 to the power of 1 equals 5" loading="lazy"></p>
+</td>
+</tr>
+<tr style="height: 53px;">
+<td style="text-align: center; vertical-align: middle; height: 53px; width: 99.9348%;" colspan="3">
+<p style="text-align: left;"><span>The identity exponent property states that any base raised to the power of 1 is equal to the base itself.</span></p>
+</td>
+</tr>
+<tr style="height: 53px;">
+<td style="width: 25.4045%; text-align: center; vertical-align: middle; height: 53px;"><strong>Zero Exponent</strong></td>
+<td style="width: 24.6956%; vertical-align: middle; text-align: center; height: 53px;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLTLtFGH0ja5ObZGQBZeXZAAiKVb2cLZOeDpQxhUkDtdgBXY05ubQAAAA%3D%3D" alt="a to the power of 0 equals 1" loading="lazy"></td>
+<td style="width: 49.8347%; vertical-align: middle; text-align: center; height: 53px;">
+<p>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLPztDERh9IgZgGEJY%2BVC7fzhbIzoeogkkB9dsBAOkGH2tuAAAA" alt="14 to the power of 0 equals 1" loading="lazy"></p>
+</td>
+</tr>
+<tr style="height: 53px;">
+<td style="text-align: center; vertical-align: middle; height: 53px; width: 99.9348%;" colspan="3">
+<p style="text-align: left;"><span>The zero exponent property states that any base raised to the power of zero equals 1. Another example of this property is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMBlJF%2BeVwuTw7Uxt9IAliGUNY%2BlCpfDs15Qonc2ugQD6Seku4enMU9fpo5lrA1RkaoimEuEMf4bA8OwN0u22h1gK1w6SA3rIDADtx0W0FAQAA" alt="open parentheses fraction numerator 5 cubed times 9 to the power of 7 over denominator 8 to the power of 11 end fraction close parentheses to the power of 0 equals 1" loading="lazy">. Regardless of what is in the parenthesis, because the whole parenthesis is raised to the power of 0 the property allows us to reduce the whole expression to 1.</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br>We will begin by looking at the Power of a Power property and how it works.</p>
+<h4><span style="color: #843fa1;"><strong>What is the Power of a Power Property?</strong></span></h4>
+<p>The power of a power property is a rule in mathematics that helps us simplify expressions where a base with an exponent is raised to another exponent. This property states that when you have an exponent raised to another exponent, you multiply the exponents.</p>
+<p><strong>Mathematical Notation:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXOzbRLtNEHkiBWLoSlD5HSRyjNtMtDkcrNt7MFsvOxmFKUX45sFlCNmnKFk7k1VDmSSWCVcLuArrQDABdq2bbUAAAA" alt="open parentheses a to the power of m close parentheses to the power of n equals a to the power of m times n end exponent" loading="lazy"></p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M01 L3b P1.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M01 L3b P1.mp4" data-media-id="m-Bdp9aTHsAaUvbvMutsY9PrCUFKgwzT1" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M01-L3b-P1.mp4" data-media-id="m-Bdp9aTHsAaUvbvMutsY9PrCUFKgwzT1" data-media-type="video"></video></p>
+<h4><span style="color: #843fa1;"><strong>How to Use the Power of a Power Property:</strong></span></h4>
+<ol>
+<li>
+<p><strong>Identify the Base and Exponents</strong>:</p>
+<ul>
+<li>Look at the expression and identify the base and the exponents.</li>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXOzbMzttEHkiCWEYSlD5HSRyjNszNBkwIaagcAN8XVlYMAAAA%3D" alt="open parentheses 3 squared close parentheses to the power of 4" loading="lazy">, where 3 is the base, 2 is the first exponent (m), and 4 is the second exponent (n).</li>
+</ul>
+</li>
+<li>
+<p><strong>Multiply the Exponents</strong>:</p>
+<ul>
+<li>Multiply the exponents together.</li>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3305NucLJ3BrIzQdLmMAlbOFiFhAxfZBFdgAWAiKCbwAAAA%3D%3D" alt="2 times 4 equals 8" loading="lazy">.</li>
+</ul>
+</li>
+<li>
+<p><strong>Simplify the Expression</strong>:</p>
+<ul>
+<li>Rewrite the expression using the new exponent.</li>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXOzbMzttEHkiCWEYSlD5HSRyjNszNBkcrNt7MFsvOxmFKUX45sFlCNmnKFk7k1VDmSSWCVhA3Ms7NAcxbQQ3YA%2BgnfRP8AAAA%3D" alt="open parentheses 3 squared close parentheses to the power of 4 equals 3 to the power of 2 times 4 end exponent equals 3 to the power of 8" loading="lazy">.</li>
+</ul>
+</li>
+</ol>
+<h4>Example 1</h4>
+<p>Generate an equivalent expression using the power of a power property for the given numerical expression.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAF2NSwqAMAxEryIeoEFF%2FFBzAj2E%2BF3YVLQSj2%2BwouDmMTBvEm1aNwenWWivwtm5tQRgZsWJstsEUVHk0Ihyo6lD1GY%2FVuE4UDf0EjbLQsJMg1Abi0qSfUXC%2BGkIU5%2FAV%2BC38N0iTH6GfMULHaDSEqQAAAA%3D" alt="open parentheses 7.2 to the power of 5 close parentheses cubed" loading="lazy"></p>
+<ul>
+<li>Begin by multiplying the exponents and keeping the base.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5duY2%2BkDSJjffTg%2FIyocrzLMzgsrk2ZlCWPoQKX2IXn2EWXl2xigqgMbYQg0jxgKYU0zhKtWUK5zMreFGwE2HWkyOJXl2hujeAAaNHQBLL58%2BSQEAAA%3D%3D" alt="open parentheses 7.2 to the power of 5 close parentheses cubed equals 7.2 to the power of 5 times 3 end exponent equals 7.2 to the power of 15" loading="lazy"></li>
+</ul>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5duY2%2BkDSJjffTg%2FIyocrzLMzgsrk2ZlCWPoQKX2IXn2EWXl2xigqgMbYQg0jzgJDdBuArrYDAJiyJcbkAAAA" alt="open parentheses 7.2 to the power of 5 close parentheses cubed equals 7.2 to the power of 15" loading="lazy">.</p>
+<h4><br>Example 2</h4>
+<p>Generate an equivalent expression using the power of a power property for the given numerical expression.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQWTm1aUmAyk8uyMbPSBJIhlDGHpQ%2BX0EYrz7ExgcmBjUKTM0aSADrADAEk10hOvAAAA" alt="open parentheses open parentheses 2 over 3 close parentheses to the power of 4 close parentheses to the power of 7" loading="lazy"></p>
+<ul>
+<li>Begin by multiplying the exponents and keeping the base.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQWTm1aUmAyk8uyMbPSBJIhlDGHpQ%2BX0EYrz7ExgcmBjUKTMUaRy8%2B1sgex8Cm0syi9HthdonppyhZO5NdRoJFvBKqlrOVCVBZp%2FgaFqBwBKku%2FzhAEAAA%3D%3D" alt="open parentheses open parentheses 2 over 3 close parentheses to the power of 4 close parentheses to the power of 7 equals open parentheses 2 over 3 close parentheses to the power of 4 times 7 end exponent equals open parentheses 2 over 3 close parentheses to the power of 28" loading="lazy"></li>
+</ul>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQWTm1aUmAyk8uyMbPSBJIhlDGHpQ%2BX0EYrz7ExgcmBjUKTMUaRy8%2B1sgex8im00skCzEugxOwAp00BMBwEAAA%3D%3D" alt="open parentheses open parentheses 2 over 3 close parentheses to the power of 4 close parentheses to the power of 7 equals open parentheses 2 over 3 close parentheses to the power of 28" loading="lazy">.</p>
+<h4><strong><br><span style="color: #843fa1;"><br>What is the Power of a Product Property?</span></strong></h4>
+<p>The power of a product property is a rule in mathematics that helps us simplify expressions where a product (multiplication) of two or more numbers is raised to an exponent. This property states that when you have a product raised to a power, you can apply the exponent to each factor in the product.</p>
+<p><strong>Mathematical Notation:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5KZdok2%2BkDSJjffTk25wsncGsjNB0skQST0ISr1EToz7XJhUhAz8%2B1sobogfIShWJSi2IKpPg9FvT7Im3YA02gFLe0AAAA%3D" alt="open parentheses a times b close parentheses to the power of m equals a to the power of m times a to the power of n" loading="lazy"></p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M01 L3b P2.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M01 L3b P2.mp4" data-media-id="m-Frewq1sLvogvxpHvA2GSc8GSmtQuEAV" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M01-L3b-P2.mp4" data-media-id="m-Frewq1sLvogvxpHvA2GSc8GSmtQuEAV" data-media-type="video"></video></p>
+<h4><span style="color: #843fa1;"><strong>How to Use the Power of a Product Property:</strong></span></h4>
+<ol>
+<li>
+<p><strong>Identify the Factors and Exponent</strong>:</p>
+<ul>
+<li>Look at the expression and identify the bases in the product and the exponent.</li>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5dkY2%2BkDSJjffTk25wsncGsjNB0sYQmX0IUr1EVrz7MxhUmBD9UGOsQMAgpWuzZMAAAA%3D" alt="open parentheses 2 times 12 close parentheses to the power of 7" loading="lazy">, where 2 and 12 are the bases, and 7 is the exponent.</li>
+</ul>
+</li>
+<li>
+<p><strong>Apply the Exponent to Each Factor</strong>:</p>
+<ul>
+<li>Raise each base in the product to the given exponent.</li>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5dkY2%2BkDSJjffTk25wsncGsjNB0sYQmX0IUr1EVrz7MxhUhBD8%2B1sodogfISpWJSiWANTb4hLgz7Io3YAVmEPde8AAAA%3D" alt="open parentheses 2 times 12 close parentheses to the power of 7 equals 2 to the power of 7 times 12 to the power of 7" loading="lazy">.</li>
+</ul>
+</li>
+</ol>
+<p>This property is most helpful when the bases already have exponents. When you distribute the exponent to the bases, you would multiply by an exponent that may already be there.</p>
+<h4><br>Example 3</h4>
+<p>Generate an equivalent expression using the power of a product property for the given numerical expression.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5dsY2%2BkDSJjffTk25wsncGsjNB0uYQCT0ISr1ETrz7ExhUmAz9UFusQMAsc8IBpIAAAA%3D" alt="open parentheses 3 times 4 close parentheses to the power of 5" loading="lazy"></p>
+<ul>
+<li>Begin by distributing the exponent to each of the bases.</li>
+</ul>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5dsY2%2BkDSJjffTk25wsncGsjNB0uYQCT0ISr1ETrz7ExhUhAz8%2B1sobogfIShWJSi2AJTb4JDvT7Im3YAnY548e0AAAA%3D" alt="open parentheses 3 times 4 close parentheses to the power of 5 equals 3 to the power of 5 times 4 to the power of 5" loading="lazy">.</p>
+<h4><br>Example 4</h4>
+<p>Generate an equivalent expression using the power of a product property for the given numerical expression.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5dqY2%2BkDSJjffTg%2FIyocrzLMzMoFK5dkZQ1j6ULl8OzXlCidzazQN5nD1Jijq9SGW6SMsz7MzQ1MBdKYdADgrlO%2FVAAAA" alt="open parentheses 5.24 cubed times 7 to the power of 4 close parentheses to the power of 6" loading="lazy"></p>
+<ul>
+<li>Begin by distributing the exponent to each of the bases. When distributing, you multiply the exponent you are distributing to the exponents already on the bases.</li>
+<li>So, you would multiply 3*6=18 as the exponent on the base 5.24.</li>
+<li>Then 4*6=24 as the exponent on the base 7.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJVRyw6CMBD8FYOJRzY8FNCyB8%2FyEUZRDnZLoKZ8vhspVXqCy2SSnZ2Z7Ap51c1mkC%2Fqy6DRuj0CGGNCk4Sqe0JUFDlULPlCdQlQyP7dMj5qutV3Jp0yjIR7AYxCKgyZKSckjFM7IkxGBnamcLcdztnJW8icPp3pYQyDXzjhwXcsrdmiRlP5xElnhf7sbfKi3pNrutZ1VXfCKF95zti%2FJz8VP7rQcT4DAgAA" alt="open parentheses 5.24 cubed times 7 to the power of 4 close parentheses to the power of 6 equals 5.24 to the power of 3 times 6 end exponent times 7 to the power of 4 times 6 end exponent equals 5.24 to the power of 18 times 7 to the power of 24" loading="lazy"></li>
+</ul>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXIKMovB5J5dqY2%2BkDSJjffTg%2FIyocrzLMzMoFK5dkZQ1j6ULl8OzXlCidzazQN5nD1Jijq9SGW6SMsz7MzQzfRFmoYkS4ytCDRSUbobgIGjB0Asrn2w0cBAAA%3D" alt="open parentheses 5.24 cubed times 7 to the power of 4 close parentheses to the power of 6 equals 5.24 to the power of 18 times 7 to the power of 24" loading="lazy">.</p>
+<h4><strong><br><span style="color: #843fa1;"><br>What is the Power of a Quotient Property?</span></strong></h4>
+<p>The power of a quotient property is a rule in mathematics that helps us simplify expressions where a quotient (division) of two numbers is raised to an exponent. This property states that when you have a quotient raised to a power, you can apply the exponent to both the numerator and the denominator of the quotient.</p>
+<p><strong>Mathematical Notation:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMBlKZdok2%2BkASxEqCsPShcvoIxZl2uTA5iDH5drZAdj7CHIgwsmloOmAKknAoQNgKdLEdAErn9azgAAAA" alt="open parentheses a over b close parentheses to the power of m equals a to the power of m over b to the power of m" loading="lazy"></p>
+<p><video controls preload="metadata" style="width: 640px; height: 360px; display: inline-block;" title="MAT07 M01 L3b P3.mp4" data-media-type="video" allowfullscreen="allowfullscreen" allow="fullscreen" data-titletext="MAT07 M01 L3b P3.mp4" data-media-id="m-KqSu5kCZnDXCAsBf9LKgpj5gDSveyUS" loading="lazy"><source src="https://optimaondemand.github.io/mj-grade-7-mathematics/media/MAT07-M01-L3b-P3.mp4" data-media-id="m-KqSu5kCZnDXCAsBf9LKgpj5gDSveyUS" data-media-type="video"></video></p>
+<h4><span style="color: #843fa1;"><strong>How to Use the Power of a Quotient Property:</strong></span></h4>
+<ol>
+<li>
+<p><strong>Identify the Numerator, Denominator, and Exponent</strong>:</p>
+<ul>
+<li>Look at the expression and identify the numerator, denominator, and the exponent.</li>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMBlJ5dsY2%2BkASxDKBsPShcvoIxXl25jA5sDH6IOvtADzVucmFAAAA" alt="open parentheses 3 over 4 close parentheses to the power of 7" loading="lazy">, where 3 is the numerator, 4 is the denominator, and 7 is the exponent.</li>
+</ul>
+</li>
+<li>
+<p><strong>Apply the Exponent to Both the Numerator and the Denominator</strong>:</p>
+<ul>
+<li>Raise both the numerator and the denominator to the given exponent.</li>
+<li>Example: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMBlJ5dsY2%2BkASxDKBsPShcvoIxXl25jA5iDH5drZAdj7CHIgwsmloOmAKTHAoQNgKdLEdABqVSgrgAAAA" alt="open parentheses 3 over 4 close parentheses to the power of 7 equals 3 to the power of 7 over 4 to the power of 7" loading="lazy"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord"><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist-s">​.</span></span></span></span></span></span></span></span></li>
+</ul>
+</li>
+</ol>
+<h4><br>Example 5</h4>
+<p>Generate an equivalent expression using the power of a quotient property for the given numerical expression.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMBlJ5dqY2%2BkASxDKHsPShcvoIxXl2FjA5sDH6IOvtAFK3F5aFAAAA" alt="open parentheses 5 over 7 close parentheses to the power of 8" loading="lazy"></p>
+<ul>
+<li>Begin by distributing the exponent to the numerator and the denominator.</li>
+</ul>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMBlJ5dqY2%2BkASxDKHsPShcvoIxXl2FjA5iDH5drZAdj7CHIgwsmloOmAKzHEoQNgKdLEdAHbLQVngAAAA" alt="open parentheses 5 over 7 close parentheses to the power of 8 equals 5 to the power of 8 over 7 to the power of 8" loading="lazy">.</p>
+<h4><br>Example 4</h4>
+<p>Generate an equivalent expression using the power of a quotient property for the given numerical expression.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMhovm2Rnb6ANJJJY%2BVAqmwASuwARFgT7UJH2E0Xl2ZmhKgI6wAwCpude2swAAAA%3D%3D" alt="open parentheses 3 cubed over 4 to the power of 4 close parentheses to the power of 6" loading="lazy"></p>
+<ul>
+<li>Begin by distributing the exponent to the numerator and the denominator. When distributing, you multiply the exponent you are distributing to the exponents already on the bases.</li>
+<li>So, you would multiply 3*6=18 as the exponent on the numerator.</li>
+<li>Then 4*6=24 as the exponent on the denominator.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMhovm2Rnb6ANJJJY%2BVAqmwASuwARFgT7UJH2E0Xl2Zqhm5NvZAtn5uG0tyi9H4efbqSlXOJlbQ3UhGQhWicttMGNMSDIG5gPCzsyzM7QgFDpGuIIHGBF2AAdYUVS3AQAA" alt="open parentheses 3 cubed over 4 to the power of 4 close parentheses to the power of 6 equals 3 to the power of 3 times 6 end exponent over 4 to the power of 4 times 6 end exponent equals 3 to the power of 18 over 4 to the power of 24" loading="lazy"></li>
+</ul>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDItNS85NQXEKEpMhovm2Rnb6ANJJJY%2BVAqmwASuwARFgT7UJH2E0Xl2Zqhm5NvZAtn5%2BGw1tCBkrREue4E%2BtAMAYsGDrxABAAA%3D" alt="open parentheses 3 cubed over 4 to the power of 4 close parentheses to the power of 6 equals 3 to the power of 18 over 4 to the power of 24" loading="lazy">.</p>
+<h4><br>Conclusion</h4>
+<p>We have looked at several properties from the Laws of Exponents to help us understand how to generate equivalent expressions to simplify numerical expressions with exponents. By simplifying expressions, it makes the expressions easier to evaluate or manageable to work with. We can use properties individually to evaluate an expression or we can use properties collectively in more complex expressions to create an expression with a single exponent. The power of a power property is a useful tool for simplifying expressions where an exponent is raised to another exponent. Remember the key step: multiply the exponents together. The power of a product property is a useful tool for simplifying expressions where a product of numbers is raised to an exponent. Remember the key step: apply the exponent to each factor in the product. The power of a quotient property is a useful tool for simplifying expressions where a quotient of numbers is raised to an exponent. Remember the key step: apply the exponent to both the numerator and the denominator. These properties can be applied to any base, whether it's a whole number, fraction, or decimal. Use these properties to simplify your expressions and make calculations easier!</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How do you apply the power of a power, power of a product, and power of a quotient rules?</p>
+<p>2. How do these rules help in simplifying expressions?</p>
+<p>3. How can you generate equivalent expressions using exponents?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.03b &middot; Power of a Power, Product, and Quotient</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

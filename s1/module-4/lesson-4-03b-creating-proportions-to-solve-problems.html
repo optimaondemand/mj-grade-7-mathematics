@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.03b Creating Proportions to Solve Problems</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GRADE 7 MATHEMATICS</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Percentages & Proportional Reasoning</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.03b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Percentages & Proportional Reasoning</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.03b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Creating Proportions to Solve Problems</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Constant of Proportionality:</strong><span> This is a number that shows the relationship between two quantities that are proportional to each other. If you multiply one quantity by this constant, you get the other quantity. It's like the "fixed rate" that connects two things that change together.</span></p>
+<p><span><strong>Cross Multiplication:</strong> This is a method used to solve proportions. When you have two ratios or fractions set equal to each other, cross multiplication involves multiplying the numerator of one ratio by the denominator of the other, and vice versa. It helps you find missing values in the ratios.</span></p>
+<p><span><strong>Equivalent Ratios:</strong> These are ratios that express the same relationship between numbers, even though the numbers themselves might be different. For example, 2:4 and 3:6 are equivalent ratios because they both represent the same proportion.</span></p>
+<p><span><strong>Proportion:</strong> A proportion is an equation that shows two ratios are equal. It's a way of saying that the relationship between one set of numbers is the same as the relationship between another set of numbers.</span></p>
+<p><span><strong>Proportional Relationships:</strong> This term describes a relationship between two quantities where the ratio of one quantity to the other is constant. In simpler terms, if you increase one quantity, the other increases at a consistent rate, and the same is true if you decrease them.</span></p>
+<p><span><strong>Rate:</strong> A rate is a special kind of ratio that compares two quantities measured in different units, like miles per hour or price per pound. It tells you how much of one thing there is compared to another thing.</span></p>
+<p><span><strong>Ratio:</strong> A ratio is a comparison of two quantities by division. It tells you how much of one thing there is compared to another. Ratios can be written in different ways, like 3 to 4, 3:4, or 3/4.</span></p>
+<p><span><strong>Unit Rate:</strong> This is a rate with a denominator of one. It tells you how much of something there is per one unit of something else. For example, if a car travels 60 miles in 2 hours, the unit rate is 30 miles per hour.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>Today, we will be exploring using proportions and proportional relationships to solve problems with ratios and rates. We will be exploring how we can use ratios and rates to set up relationships and solve problems as we get ready to explore conversions and eventually proportional relationships represented by equations.</p>
+<h4><br>What is a Proportion?</h4>
+<p>A proportion is an equation that shows two ratios are equal. It's like saying one relationship between numbers is the same as another relationship. For example, if 4 apples cost $2, then we might expect 8 apples to cost $4. This can be written as the proportion <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSObZmdjoA0mb3Hw7NeUKRwNrIDcfyM20SwSyMsGsAiysHDgrFc4qhrD0oWZDyHw7FaiReXZGELugCvRhTsm3s4UqQXObBR3dZoLVbfqg8LUDAAeJ%2FZpmAQAA" alt="fraction numerator 4 space a p p l e s over denominator $ 2 end fraction equals fraction numerator 8 space a p p l e s over denominator $ 4 end fraction" loading="lazy">.</p>
+<p>We can use proportions to find a missing value using cross multiplication. For example, if we did not know how many apples we bought, but we spent $8. Then we could set up a proportion and use a variable for the unknown to solve using cross multiplication.</p>
+<h4>Cross Multiplication: A Handy Tool</h4>
+<p>Cross multiplication is a technique we use to solve proportions. It involves multiplying across the equal sign diagonally. Let's break it down with examples.</p>
+<h4><br>Example 1</h4>
+<p>If 5 pencils cost $1.25, how much do 8 pencils cost?</p>
+<ul>
+<li>Set up the proportion, use x for the unknown amount - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAMWR0QrCMAxFf0Wm%2BLg4Rdi0C%2FjuPmIMdYW1GV2h%2FXzj1gX0B3y5OQm3yYUq0%2Fp%2BE81gpzrrvR8vACGEPJxyci8oqqqEhi2zNPcMlXm6tuPiKLBaPCtgVYZwv423w5Vb4lbjyKRneghZoU5ICw1C00KQrixKuEvLLRZyNZfZMUVJr2BNSlgnz0%2F08g%2FRNcYvw5oSPh%2BBb1017%2ByPAQAA" alt="fraction numerator 5 space p e n c i l s over denominator $ 1.25 end fraction equals fraction numerator 8 space p e n c i l s over denominator $ x end fraction" loading="lazy"></li>
+<li>Cross multiply the proportion to create an equation - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87URh9I2uQW5ZeD%2BYZQfr6dHpCVDxYzgirSh6jSh%2BnOt7OFqoEbZwHVnmlXAWRloihWU65wNLCG6shXADk6OT8nv8hWSdnNzQAIlEBKjAwtjeCKUPUgXAuWcDKHScBtQ3ISfq%2Bgm4BwOVXdicNhBrDwBBptBwDxl1GZvgEAAA%3D%3D" alt="fraction numerator 5 over denominator 1.25 end fraction equals 8 over x space rightwards arrow space 5 times x equals 1.25 times 8 space rightwards arrow space 5 x equals 10" loading="lazy"></li>
+<li>Solve for x by dividing both sides by the coefficient of x - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJ1Pyw6CMBD8FVITjxQwJqLQxAsn%2BYgGERrpLik15fNdkIcknuxhmpnuzkwTLW3t9bqBLmW1te2Zc%2Bec7w4%2BmoqHcXziOY2MkN%2BYSPTDyIIug46whKLBrvQArbQKIWWv9q5khSCbzhr1LIcVEMeEExJMCyQq0RNXg7j1GioV2KBJ2S7LAjrsD38%2BF0WREsG1OYgw%2BIxr%2BBW2mi0O%2B11%2FDS6TzUijMI42wvq%2BfOwrGkQ0m1KgeAOIisEcdwEAAA%3D%3D" alt="fraction numerator up diagonal strike 5 x over denominator up diagonal strike 5 end fraction equals 10 over 5 space rightwards arrow space x equals 2" loading="lazy"></li>
+<li>We find that 8 pencils will cost $2.</li>
+</ul>
+<h4><br>Example 2</h4>
+<p><span>A car travels 150 miles in 3 hours. How long will it take to travel 250 miles at the same speed?</span></p>
+<ul>
+<li><span>Set up the proportion - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87Q1MBGH0iD2MYQlj5MNt%2FOFsjJR1ZuBFeeaVcBZGUilOuDXGEHALB3o6qMAAAA" alt="150 over 3 equals 250 over x" loading="lazy"></span></li>
+<li><span>Cross multiply - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87Q1MBGH0iD2MYQlj5MNt%2FOFsjJR1ZuBFeeaVcBZGWiKFdTrnA0sIbqyVcAOasssSgzMa%2FEVikpPydFCaTCyNDSiJAahCnILoRbieSyPDtzmLw%2ByCw7AB3DGD0NAQAA" alt="150 over 3 equals 250 over x space bold rightwards arrow bold space 150 x equals 750" loading="lazy"></span></li>
+<li><span>Solve for x - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAKWQ0Q6CMAxFf4XMxEcGGKIoLPFdPmICwuJoyZiOz7czgPrsy23a3NPeNO%2Bl7YKp1zAWrLN2OHLunAvdLkTT8jjLDrwky1vKCxN5fzOyomLQkTZQaRybANBKqxAK9hhqJVsEqUdr1L3xCIg4jXJOlWRGaKzERL3yw%2F%2B38SUYioIa%2FCQFsV%2F8v%2BwKbDfTOTrNFAb%2BJ09plARbsCvqmnlHEmfJ4lmTf10DkS6LiRcvoTDc21oBAAA%3D" alt="fraction numerator up diagonal strike 150 x over denominator up diagonal strike 150 end fraction equals 750 over 150 space bold rightwards arrow x equals 5" loading="lazy"></span></li>
+<li>We find that it will take us 5 hours to travel 250 miles at the same speed.</li>
+</ul>
+<h4><br>Example 3</h4>
+<p>The distance between the two cities is 167 miles. The distance between the two cities on a map is 2.1 inches.</p>
+<p>If two different cities are 1.7 inches apart on the same map, how far apart are they in miles?</p>
+<ul>
+<li>Set up the proportion - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87QzNxGH0jb5Bbll4NFjKD8fDs9ICsfogoipg9RpA%2FTnm9nC1UCFci0qwAKZCKZZojFNHOspumDfGEHAGMy%2BRDMAAAA" alt="fraction numerator 167 over denominator 2.1 end fraction equals fraction numerator x over denominator 1.7 end fraction" loading="lazy"></li>
+<li>Cross multiply - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87QzNxGH0jb5Bbll4NFjKD8fDs9ICsfogoipg9RpA%2FTnm9nC1UCFci0qwAKZCKZZojFNHNcpqkpVzgaWEPVgblGhpZGKAIIebwuRXIJwpFAHRbGWPRYwtwDDB47AAkBUfRNAQAA" alt="fraction numerator 167 over denominator 2.1 end fraction equals fraction numerator x over denominator 1.7 end fraction space rightwards arrow space 2.1 x equals 283.9" loading="lazy"></li>
+<li>Solve for x - <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSObZGdnoA0mb3Hw7PSArHyxmCBXLtKsAsjLtgAREORGaoEr1Yfbk29lClaBbbGGMxRRLFFPIs1BNucLRwBqqDsw1MrQ0QhFAyMP9iORSoNnGpthstDQwMTfDdAsWlj4oYuwA6Ukobp8BAAA%3D" alt="fraction numerator 2.1 x over denominator 2.1 end fraction equals fraction numerator 283.9 over denominator 2.1 end fraction space rightwards arrow space x equals 135.1904762..." loading="lazy"></li>
+<li>Round our answer to the nearest tenth - We find that they are approximately 135.2 miles apart.</li>
+</ul>
+<h4><br>Example 4</h4>
+<p><span>A recipe for 4 servings of pasta requires 2 cups of sauce. How much sauce is needed for 6 servings?</span></p>
+<p><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87IRh9IglgmEJY%2BTC7fzhbIyUcozrSrAApkghWbYShWU65wNLCG6gBzjQwtjVAEEPJw25AMRdiXZ2cIcxaJ5mI3zRjmWKD37QDQmlO7LQEAAA%3D%3D" alt="2 over 4 equals x over 6 space rightwards arrow space 4 x equals 12 space rightwards arrow space x equals 3" loading="lazy"></span></p>
+<p><span>For 6 servings we will need 3 cups of sauce.</span></p>
+<h4><span><br><strong>Conclusion</strong></span></h4>
+<p><span>Proportions and cross-multiplication are powerful tools for solving real-world problems involving ratios and rates. Remember to set up your proportion correctly, cross multiply, and then solve for the unknown. With practice, you'll be a pro at this in no time!</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is a proportion and how is it used to represent equivalent ratios?</p>
+<p>2. How can proportions be used to solve real-world problems?</p>
+<p>3. Why is it important to understand proportions in everyday life?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GRADE 7 MATHEMATICS &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.03b &middot; Creating Proportions to Solve Problems</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>
