@@ -1,0 +1,456 @@
+{
+ "schema": "optima-build-logistics/1",
+ "course": {
+  "code": "1205040",
+  "title": "M/J Grade 7 Mathematics",
+  "subject": "math"
+ },
+ "grading": {
+  "points": 10
+ },
+ "pad": {
+  "paper": "lined",
+  "save": false
+ },
+ "shared": "obl",
+ "lessons": [
+  {
+   "page": "1-01a-defining-a-rational-number.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Lesson 1.01a Defining a Rational Number",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-01b-rewriting-rational-numbers-with-repeating-decimals.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "Lesson 1.01b Rewriting Rational Numbers with Repeating Decimals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02a-plotting-numbers-in-different-forms.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "Lesson 1.02a Plotting Numbers in Different Forms",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02b-solving-problems-with-numbers-in-different-forms.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Lesson 1.02b Solving Problems with Numbers in Different Forms",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03a-product-and-quotient-of-a-power.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Lesson 1.03a Product and Quotient of a Power",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03b-power-of-a-power-product-and-quotient.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Lesson 1.03b Power of a Power, Product, and Quotient",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03c-generating-equivalent-numerical-expressions-with-exponents.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "Lesson 1.03c Generating Equivalent Numerical Expressions with Exponents",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03d-evaluating-numerical-expressions-with-exponents.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Lesson 1.03d Evaluating Numerical Expressions with Exponents",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-01a-adding-and-subtracting-integers.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Lesson 2.01a Adding and Subtracting Integers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-01b-multiplying-and-dividing-integers.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Lesson 2.01b Multiplying and Dividing Integers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-02a-operations-with-rational-numbers.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "Lesson 2.02a Operations with Rational Numbers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-02b-solving-problems-involving-rational-numbers.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Lesson 2.02b Solving Problems Involving Rational Numbers",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-03a-solving-problems-involving-the-order-of-operations.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Lesson 2.03a Solving Problems Involving the Order of Operations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-01a-generating-equivalent-algebraic-expressions.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Lesson 3.01a Generating Equivalent Algebraic Expressions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-01b-adding-and-subtracting-linear-expressions.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Lesson 3.01b Adding and Subtracting Linear Expressions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02a-solving-one-step-linear-equations.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "Lesson 3.02a Solving One-Step Linear Equations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02b-solving-two-step-linear-equations.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Lesson 3.02b Solving Two-Step Linear Equations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02c-writing-and-solving-linear-equations.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Lesson 3.02c Writing and Solving Linear Equations",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03a-solving-one-step-linear-inequalities.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "Lesson 3.03a Solving One-Step Linear Inequalities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03b-writing-and-solving-linear-inequalities.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Lesson 3.03b Writing and Solving Linear Inequalities",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-01a-solving-problems-involving-percentages.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "Lesson 4.01a Solving Problems Involving Percentages",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02a-solving-problems-with-percent-increase-decrease-and-error.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Lesson 4.02a Solving Problems with Percent Increase, Decrease, and Error",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02b-discounts-markups-taxes-tips-and-fees.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Lesson 4.02b Discounts, Markups, Taxes, Tips, and Fees",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02c-simple-interest.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "Lesson 4.02c Simple Interest",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-03a-ratios-and-rates.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Lesson 4.03a Ratios and Rates",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-03b-creating-proportions-to-solve-problems.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Lesson 4.03b Creating Proportions to Solve Problems",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-04a-currency-conversions.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Lesson 4.04a Currency Conversions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-04b-converting-units-of-length-and-area.html",
+   "week": 8,
+   "lesson": 3,
+   "title": "Lesson 4.04b Converting Units of Length and Area",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-04c-converting-units-of-mass-and-volume.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "Lesson 4.04c Converting Units of Mass and Volume",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-01a-defining-and-determining-proportional-relationships.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Lesson 5.01a Defining and Determining Proportional Relationships",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-02a-define-constant-of-proportionality-from-a-graph.html",
+   "week": 9,
+   "lesson": 2,
+   "title": "Lesson 5.02a Define Constant of Proportionality from a Graph",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-02b-determining-a-constant-of-proportionality.html",
+   "week": 9,
+   "lesson": 3,
+   "title": "Lesson 5.02b Determining a Constant of Proportionality",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-03a-graphing-a-proportional-relationship-given-an-equation.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "Lesson 5.03a Graphing a Proportional Relationship Given an Equation",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-03b-graphing-a-proportional-relationship-given-a-table-or-description.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "Lesson 5.03b Graphing a Proportional Relationship Given a Table or Description",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-04a-writing-an-equation-from-a-graph.html",
+   "week": 10,
+   "lesson": 3,
+   "title": "Lesson 5.04a Writing an Equation from a Graph",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-04b-writing-an-equation-given-a-table-or-description.html",
+   "week": 10,
+   "lesson": 4,
+   "title": "Lesson 5.04b Writing an Equation Given a Table or Description",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-05a-solving-real-world-problems-using-a-proportional-relationship.html",
+   "week": 11,
+   "lesson": 1,
+   "title": "Lesson 5.05a Solving Real-World Problems Using a Proportional Relationship",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  }
+ ],
+ "immersive": [
+  {
+   "week": 1,
+   "where": "1-01a-defining-a-rational-number.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 2,
+   "where": "1-03a-product-and-quotient-of-a-power.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 3,
+   "where": "2-01a-adding-and-subtracting-integers.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 4,
+   "where": "2-03a-solving-problems-involving-the-order-of-operations.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 5,
+   "where": "3-01b-adding-and-subtracting-linear-expressions.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 6,
+   "where": "3-03a-solving-one-step-linear-inequalities.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 7,
+   "where": "4-02a-solving-problems-with-percent-increase-decrease-and-error.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 8,
+   "where": "4-03b-creating-proportions-to-solve-problems.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 9,
+   "where": "5-01a-defining-and-determining-proportional-relationships.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 10,
+   "where": "5-03a-graphing-a-proportional-relationship-given-an-equation.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  },
+  {
+   "week": 11,
+   "where": "5-05a-solving-real-world-problems-using-a-proportional-relationship.html",
+   "what": "Build it in VR (optional VR build task from the original course)",
+   "source": "original coursework"
+  }
+ ]
+}

@@ -1,0 +1,1729 @@
+{
+ "module": "M/J Grade 7 Mathematics",
+ "note": "Semester 1 sparkle lessons (1.01a to 5.05a). Per lesson: a title sign, every picture the lesson shows, and each worked example's question when it is plain text. The owl logo, the teacher portrait and figures drawn in HTML are left out.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#F6F7FC",
+  "ink": "#0E1C42",
+  "muted": "#5d6883"
+ },
+ "lessons": [
+  {
+   "page": "1-01a-defining-a-rational-number.html",
+   "heading": "1.01a",
+   "title": "Defining a Rational Number",
+   "folder": "1.01a - Defining a Rational Number",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining a Rational Number"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-01b-rewriting-rational-numbers-with-repeating-decimals.html",
+   "heading": "1.01b",
+   "title": "Rewriting Rational Numbers with Repeating Decimals",
+   "folder": "1.01b - Rewriting Rational Numbers wit",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Rewrite the decimal 0.375 as a fraction and a percentage.",
+       "short": "Example",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Rewrite the percentage 84% as a decimal and fraction.",
+       "short": "Example",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rewriting Rational Numbers with Repeating Decimals"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M01L01bIMGSingleRepeat.jpg",
+       "label": "Example 3"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M01L01bIMGImproperRepeat.jpg",
+       "label": "Example 4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-02a-plotting-numbers-in-different-forms.html",
+   "heading": "1.02a",
+   "title": "Plotting Numbers in Different Forms",
+   "folder": "1.02a - Plotting Numbers in Different",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M01L02aIMGPKCPlottingDecimals1.jpg",
+       "label": "Example 3"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M01L02aIMGPKCPlottingDecimals2.jpg",
+       "label": "Example 4"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Plotting Numbers in Different Forms"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M01L02aIMGPlotting.jpg",
+       "label": "Example"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-02b-solving-problems-with-numbers-in-different-forms.html",
+   "heading": "1.02b",
+   "title": "Solving Problems with Numbers in Different Forms",
+   "folder": "1.02b - Solving Problems with Numbers",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M01L02bIMGPKCComparingFractions.jpg",
+       "label": "Problem 1"
+      },
+      {
+       "type": "moment",
+       "text": "If you saved $0.45 and your friend saved $0.5, who saved more?",
+       "short": "Example",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "When comparing 0.68 to 0.69,",
+       "short": "Example",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You and your friend are comparing running times. You ran 0.85 miles, and your friend ran 0.9 miles. Who ran further?",
+       "short": "Problem 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems with Numbers in Different Forms"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If you've read 0.4 or 40% of a book,",
+       "short": "Example",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-03a-product-and-quotient-of-a-power.html",
+   "heading": "1.03a",
+   "title": "Product and Quotient of a Power",
+   "folder": "1.03a - Product and Quotient of a Powe",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Product and Quotient of a Power"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-03b-power-of-a-power-product-and-quotient.html",
+   "heading": "1.03b",
+   "title": "Power of a Power, Product, and Quotient",
+   "folder": "1.03b - Power of a Power, Product, and",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Use the distributive property to simplify 4(6 + 2) .",
+       "short": "Applying the Distributive Property",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Power of a Power, Product, and Quotient"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-03c-generating-equivalent-numerical-expressions-with-exponents.html",
+   "heading": "1.03c",
+   "title": "Generating Equivalent Numerical Expressions with Exponents",
+   "folder": "1.03c - Generating Equivalent Numerica",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Equivalent Numerical Expressions with Exponents"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Mat07M01L03cIMGEquivalentExp.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M01L03cIMGEquivalentExp2.jpg",
+       "label": "Example 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-03d-evaluating-numerical-expressions-with-exponents.html",
+   "heading": "1.03d",
+   "title": "Evaluating Numerical Expressions with Exponents",
+   "folder": "1.03d - Evaluating Numerical Expressio",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M01L03dIMGPKCEquivalent.jpg",
+       "label": "Example"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Evaluating Numerical Expressions with Exponents"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M01L03dIMGEvaluate.jpg",
+       "label": "Example"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-01a-adding-and-subtracting-integers.html",
+   "heading": "2.01a",
+   "title": "Adding and Subtracting Integers",
+   "folder": "2.01a - Adding and Subtracting Integer",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M02L01aIMGPKCAddingWhole.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L01aIMGPKCSubtractingWhole.png",
+       "label": "Example"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Adding and Subtracting Integers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Subtract −6 − (−2) Let's watch this video on subtracting integers with the same signs.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Subtract −17 − 8 .",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A mountain climber ascends 300 meters and then descends 150 meters to set up camp. What is the elevation of the climber's camp?",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Sarah owes her friend $20 and her brother $15. How much total debt does Sarah have?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-01b-multiplying-and-dividing-integers.html",
+   "heading": "2.01b",
+   "title": "Multiplying and Dividing Integers",
+   "folder": "2.01b - Multiplying and Dividing Integ",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M02L01bIMGPKCGrouping1.png",
+       "label": "Warm-Up"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L01bIMGPKCGrouping2.png",
+       "label": "Example"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L01bIMGPKCGrouping3.png",
+       "label": "Example"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Multiplying and Dividing Integers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the product of 68(−5)",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the product of −27 · 14",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the product of (−18)(−26) .",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the quotient of −54 ÷ 9 .",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the quotient of (−60) ÷ (−4) .",
+       "short": "Example 6",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The temperature drops 4°C every hour during the night. If the temperature started at 0°C , what will the temperature be after 6 hours?",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-02a-operations-with-rational-numbers.html",
+   "heading": "2.02a",
+   "title": "Operations with Rational Numbers",
+   "folder": "2.02a - Operations with Rational Numbe",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M02L02aIMGPKCMultiplyFract.jpg",
+       "label": "Example"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L02aIMGPKCDivideFract.jpg",
+       "label": "Example"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L02aIMGPKCMultiplyDec.jpg",
+       "label": "Example"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L02aIMGPKCDivideDec.jpg",
+       "label": "Example"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Operations with Rational Numbers"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M02L02aIMGOperations.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L02aIMGOperations2.jpg",
+       "label": "Example 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-02b-solving-problems-involving-rational-numbers.html",
+   "heading": "2.02b",
+   "title": "Solving Problems Involving Rational Numbers",
+   "folder": "2.02b - Solving Problems Involving Rat",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The sum of seven and eight is multiplied by 3.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems Involving Rational Numbers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-03a-solving-problems-involving-the-order-of-operations.html",
+   "heading": "2.03a",
+   "title": "Solving Problems Involving the Order of Operations",
+   "folder": "2.03a - Solving Problems Involving the",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M02L03aIMGPKCOrder1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L03aIMGPKCOrder2.jpg",
+       "label": "Example 2"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems Involving the Order of Operations"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M02L03IMGOrder1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M02L03IMGOrder2.jpg",
+       "label": "Example 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-01a-generating-equivalent-algebraic-expressions.html",
+   "heading": "3.01a",
+   "title": "Generating Equivalent Algebraic Expressions",
+   "folder": "3.01a - Generating Equivalent Algebrai",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Apply the distributive property. 3(12 + 15)",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Apply the distributive property. 5(7 + 9)",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Generating Equivalent Algebraic Expressions"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Generate an equivalent algebraic expression for the given expression. 2.8 x − 6 + 10 x − 1",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Generate an equivalent expression using the distributive property on the given algebraic expression. −4(11 x − 5.2)",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Generate an equivalent expression for the given expression. 8(−11 y + 7 xy ) − 10(17 xy − 10 y )",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-01b-adding-and-subtracting-linear-expressions.html",
+   "heading": "3.01b",
+   "title": "Adding and Subtracting Linear Expressions",
+   "folder": "3.01b - Adding and Subtracting Linear",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Combine the like terms to generate an equivalent expression. 14 x − 4 x + −16 y − 19 y",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Combine like terms to generate an equivalent expression. 7 y + 16 x − 19 x + 3 y + 12",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Adding and Subtracting Linear Expressions"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Add the given linear expressions; 17.3 x − 4 and −13.2 x + 8.9",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02a-solving-one-step-linear-equations.html",
+   "heading": "3.02a",
+   "title": "Solving One-Step Linear Equations",
+   "folder": "3.02a - Solving One-Step Linear Equati",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Determine if the given value for x is a solution of the given equation. 5 x − 7 = 13; x = 7",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving One-Step Linear Equations"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the equation. 18 = 7 + x",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation. x − 19 = −27",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation. −13 + z = 11",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation. −98 = 7 x",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02b-solving-two-step-linear-equations.html",
+   "heading": "3.02b",
+   "title": "Solving Two-Step Linear Equations",
+   "folder": "3.02b - Solving Two-Step Linear Equati",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the equation. x − 19 = −27",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation. −13 + z = 11",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the equation. −98 = 7 x",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Two-Step Linear Equations"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M03L02bIMGEquation1.jpg",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M03L02bIMGEquation2.jpg",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M03L02bIMGEquation3.jpg",
+       "label": "Example 3"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M03L02bIMGEquation4.jpg",
+       "label": "Example 4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02c-writing-and-solving-linear-equations.html",
+   "heading": "3.02c",
+   "title": "Writing and Solving Linear Equations",
+   "folder": "3.02c - Writing and Solving Linear Equ",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A movie ticket costs $12, and you want to buy x tickets. How can you represent the total cost?",
+       "short": "Example",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You have $50 saved up. Each week, you save an additional $10. After x weeks, how much will you have saved?",
+       "short": "Example",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A bakery sells cupcakes for $3 each. If you want to buy x cupcakes and have a $5 coupon, how much will you pay?",
+       "short": "Example",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A gym charges a $20 sign-up fee and $15 per month. You have paid a total of $155 for your gym membership. How many months have you had your gym membership?",
+       "short": "Problem",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing and Solving Linear Equations"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A gym charges a $20 sign-up fee and $15 per month. You have paid a total of $155 for your gym membership. How many months have you had your gym membership?",
+       "short": "Problem",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03a-solving-one-step-linear-inequalities.html",
+   "heading": "3.03a",
+   "title": "Solving One-Step Linear Inequalities",
+   "folder": "3.03a - Solving One-Step Linear Inequa",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Check if 4 is a solution to the inequality x + 3 > 6 .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Check if 5 is a solution to the inequality 2 x − 4 > 6 .",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving One-Step Linear Inequalities"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve the inequality. Represent the solution set on a graph. 7 ≤ −16 + x",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the inequality. Represent the solution set on a graph. 11 + x > 3",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the inequality. Represent the solution set on a graph. 2 x > −8",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve the inequality. Represent the solution set on a graph. −7 x < −28",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03b-writing-and-solving-linear-inequalities.html",
+   "heading": "3.03b",
+   "title": "Writing and Solving Linear Inequalities",
+   "folder": "3.03b - Writing and Solving Linear Ine",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "You want to buy some new clothes and you can spend no more than $78 on the clothes.",
+       "short": "Example",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You want to save at least $250 for a new gaming system. Write an inequality to represent what you need to save.",
+       "short": "Example",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing and Solving Linear Inequalities"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-01a-solving-problems-involving-percentages.html",
+   "heading": "4.01a",
+   "title": "Solving Problems Involving Percentages",
+   "folder": "4.01a - Solving Problems Involving Per",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M04L01aIMGOKCFractionModel1.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT03U07L02IMGIndep1.jpg",
+       "label": "Example 2"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems Involving Percentages"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the missing value. 35% of 80 is what number?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the missing value. 20% of what number is 72?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Find the missing percentage. What percent of 15 is 9?",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A pitcher holds 64 ounces of water. If the pitcher is 20% full, how many ounces of water are in the pitcher?",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "On a math test, you get 17 questions correct. This is 85% of the total questions on the test. How many questions were on the math test?",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02a-solving-problems-with-percent-increase-decrease-and-error.html",
+   "heading": "4.02a",
+   "title": "Solving Problems with Percent Increase, Decrease, and Error",
+   "folder": "4.02a - Solving Problems with Percent",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Imagine you have a box of 100 chocolates, and you eat 20 of them. Find the percentage of chocolate you ate.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "There were 16 people of the 50 people invited at a party. What percent of the invited guests showed up to the party?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You answered 23 of the 40 questions on the test. What percent of the test questions did you answer?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Percent Increase, Decrease, and Error"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02b-discounts-markups-taxes-tips-and-fees.html",
+   "heading": "4.02b",
+   "title": "Discounts, Markups, Taxes, Tips, and Fees",
+   "folder": "4.02b - Discounts, Markups, Taxes, Tip",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Imagine you have a box of 100 chocolates, and you eat 20 of them. Find the percentage of chocolates you ate.",
+       "short": "Example of finding a Percentage",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A pitcher holds 64 ounces of water. If the pitcher is 20% full, how many ounces of water are in the pitcher?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Carlos has saved up some money. He spent $15 when he went out with his friends which was 25% of his savings. How much did Carlos have in savings?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "During a shoe sale, you bought a pair of shoes for $45.50. The original price of the shoes was $65. What was the percent discount on the shoes during the sale?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Discounts, Markups, Taxes, Tips, and Fees"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Susana has a coupon for 25% off a pair of shoes. She picks out a pair of shoes that costs $68.95. What will the price of the shoes be after the discount?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A small business makes soaps for $15.50. In order to make a profit, they markup each bar of soap by 35%. What is the selling price for the bars of soap?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You and your friend go out to eat. Your bill is $45.90 and you decide to tip the server 15%. What will the total bill be after tip?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02c-simple-interest.html",
+   "heading": "4.02c",
+   "title": "Simple Interest",
+   "folder": "4.02c - Simple Interest",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Evaluate the expression 5 x − 8 + 9 x when x = 3 .",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Evaluate the expression x (1 + 2.7 x y ) when x=3.6 and y=9",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Simple Interest"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Suppose you invest $850 at an interest rate of 5% for 3 years. How much interest will you earn?",
+       "short": "Example 1 (Investment)",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If you take out a loan of $3550 at an interest rate of 6.3% for 2 years, how much interest will you owe?",
+       "short": "Example 2 (Loan)",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You earned $176.40 in interest from an investment at a 4.2% rate over 4 years. How much was your initial investment?",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You took out a loan of $2800 and owed $1092 in interest at a rate of 7.8%. How long was the loan for?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-03a-ratios-and-rates.html",
+   "heading": "4.03a",
+   "title": "Ratios and Rates",
+   "folder": "4.03a - Ratios and Rates",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Ratios and Rates"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If a recipe calls for 2 cups of flour to 1 cup of sugar, what is the ratio of flour to sugar?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The ratio of boys to girls in Mrs. Starling's class is 8:17. What does this ratio represent and what is the ratio of girls to total students in the class?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Baking Cookies: If it takes 2.5 cups of flour to make 25 cookies, what is the rate of flour used per cookie?",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Walking a dog: If you walk your dog for a total of 6 miles in 2 hours, what is the rate of miles to hours?",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If 8 apples cost $4, what is the unit rate of cost per apple?",
+       "short": "Example 5",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If a car uses 15 gallons of fuel to travel 300 miles, what is the unit rate of miles per gallon?",
+       "short": "Example 6",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The cost of 2.4 pounds (lb) of oranges is $3.84. What is the unit price per pound of oranges?",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-03b-creating-proportions-to-solve-problems.html",
+   "heading": "4.03b",
+   "title": "Creating Proportions to Solve Problems",
+   "folder": "4.03b - Creating Proportions to Solve",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If 8 apples cost $4, what is the unit rate of cost per apple?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If a car uses 15 gallons of fuel to travel 300 miles, what is the unit rate of miles per gallon? At that rate, how many miles could we travel with 8 gallons of gas?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Creating Proportions to Solve Problems"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If 5 pencils cost $1.25, how much do 8 pencils cost?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A car travels 150 miles in 3 hours. How long will it take to travel 250 miles at the same speed?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A recipe for 4 servings of pasta requires 2 cups of sauce. How much sauce is needed for 6 servings?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-04a-currency-conversions.html",
+   "heading": "4.04a",
+   "title": "Currency Conversions",
+   "folder": "4.04a - Currency Conversions",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Currency Conversions"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "You have 50 U.S. dollars and the exchange rate between USD and Japanese yen (JPY) is 1 USD = 110 JPY. How much currency would you have in Japanese yen?",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-04b-converting-units-of-length-and-area.html",
+   "heading": "4.04b",
+   "title": "Converting Units of Length and Area",
+   "folder": "4.04b - Converting Units of Length and",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Converting Units of Length and Area"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Convert 15 inches to centimeters.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Convert 10 feet to meters.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Convert 50 centimeters to inches.",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Convert 5 meters to feet.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-04c-converting-units-of-mass-and-volume.html",
+   "heading": "4.04c",
+   "title": "Converting Units of Mass and Volume",
+   "folder": "4.04c - Converting Units of Mass and V",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Converting Units of Mass and Volume"
+      },
+      {
+       "type": "picture",
+       "img": "image-5.png",
+       "label": "Conversion Factors for Mass, Area, and Volume"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Converting Mass Convert 10 pounds (lbs) to kilograms (kg).",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Converting Volume Convert 5 gallons (gal) to liters (L).",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Converting Area Convert 20 square meters (m²) to square feet (ft²).",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-01a-defining-and-determining-proportional-relationships.html",
+   "heading": "5.01a",
+   "title": "Defining and Determining Proportional Relationships",
+   "folder": "5.01a - Defining and Determining Propo",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If a recipe calls for 2 cups of flour to 1 cup of sugar, what is the ratio of flour to sugar?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If 8 apples cost $4, what is the unit rate of cost per apple?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining and Determining Proportional Relationships"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M05L01aIMGGraph1.png",
+       "label": "Identifying Graphs of Proportional Relationship"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M05L01aIMGGraph2.png",
+       "label": "Identifying Graphs of Proportional Relationship"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M05L01aIMGGraph3.png",
+       "label": "Identifying Graphs of Proportional Relationship"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M05L01aIMGGraph4.png",
+       "label": "Identifying Graphs of Proportional Relationship"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-02a-define-constant-of-proportionality-from-a-graph.html",
+   "heading": "5.02a",
+   "title": "Define Constant of Proportionality from a Graph",
+   "folder": "5.02a - Define Constant of Proportiona",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "We have 8 pounds (lb) of flour that needs to be divided into 3 containers. How much will go into each container?",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Define Constant of Proportionality from a Graph"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M05L02aIMGExample1.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M05L02aIMGExample2.png",
+       "label": "Example 2"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M05L02aIMGExample3.png",
+       "label": "Example 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-02b-determining-a-constant-of-proportionality.html",
+   "heading": "5.02b",
+   "title": "Determining a Constant of Proportionality",
+   "folder": "5.02b - Determining a Constant of Prop",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If a recipe calls for 2 cups of flour to 1 cup of sugar, what is the ratio of flour to sugar?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "If 8 apples cost $4, what is the unit rate of cost per apple?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Determining a Constant of Proportionality"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-03a-graphing-a-proportional-relationship-given-an-equation.html",
+   "heading": "5.03a",
+   "title": "Graphing a Proportional Relationship Given an Equation",
+   "folder": "5.03a - Graphing a Proportional Relati",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M05L02aIMGExample1.png",
+       "label": "Example 1"
+      },
+      {
+       "type": "picture",
+       "img": "MAT07M05L02aIMGExample3.png",
+       "label": "Example 2"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Graphing a Proportional Relationship Given an Equation"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Graph the proportional relationship y = 2 x .",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-03b-graphing-a-proportional-relationship-given-a-table-or-description.html",
+   "heading": "5.03b",
+   "title": "Graphing a Proportional Relationship Given a Table or Description",
+   "folder": "5.03b - Graphing a Proportional Relati",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT09M02L03bIMGPKCPoints.jpg",
+       "label": "Example"
+      },
+      {
+       "type": "picture",
+       "img": "MAT09M02L03bIMGPKCGraphing.jpg",
+       "label": "Example"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Graphing a Proportional Relationship"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-04a-writing-an-equation-from-a-graph.html",
+   "heading": "5.04a",
+   "title": "Writing an Equation from a Graph",
+   "folder": "5.04a - Writing an Equation from a Gra",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing an Equation from a Graph"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Write the equation that represents the proportional relationship shown in the graph.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Write the equation that represents the proportional relationship shown in the graph.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-04b-writing-an-equation-given-a-table-or-description.html",
+   "heading": "5.04b",
+   "title": "Writing an Equation Given a Table or Description",
+   "folder": "5.04b - Writing an Equation Given a Ta",
+   "activities": [
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing an Equation Given a Table or Description"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-05a-solving-real-world-problems-using-a-proportional-relationship.html",
+   "heading": "5.05a",
+   "title": "Solving Real-World Problems Using a Proportional Relationship",
+   "folder": "5.05a - Solving Real-World Problems Us",
+   "activities": [
+    {
+     "name": "Warm-Up",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "MAT07M05L02aIMGExample1.png",
+       "label": "Example 1"
+      }
+     ]
+    },
+    {
+     "name": "Learn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Real-World Problems Using a Proportional Relationship"
+      }
+     ]
+    },
+    {
+     "name": "Examples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Problem: A recipe for 4 people requires 6 cups of flour. How much flour would you need for 10 people?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Problem: A recipe for 5 cookies requires 2 cups of flour. Find the constant of proportionality and determine how much flour is needed for 20 cookies.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
